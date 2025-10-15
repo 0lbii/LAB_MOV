@@ -5,7 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/wallpaper_questions"
+    android:background="@drawable/background"
     tools:context=".MainActivity">
 
 
@@ -116,6 +116,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="8dp"
+                    android:backgroundTint="#FF8C00"
+                    android:textColor="#FFFFFF"
                     android:text="Respuesta 1" />
 
                 <Button
@@ -123,6 +125,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="8dp"
+                    android:backgroundTint="#FF8C00"
+                    android:textColor="#FFFFFF"
                     android:text="Respuesta 2" />
 
                 <Button
@@ -130,12 +134,16 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="8dp"
+                    android:backgroundTint="#FF8C00"
+                    android:textColor="#FFFFFF"
                     android:text="Respuesta 3" />
 
                 <Button
                     android:id="@+id/answer_button4"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:backgroundTint="#FF8C00"
+                    android:textColor="#FFFFFF"
                     android:text="Respuesta 4" />
             </LinearLayout>
 
@@ -144,12 +152,12 @@
         <TextView
             android:id="@+id/question_question"
             android:layout_width="304dp"
-            android:layout_height="56dp"
+            android:layout_height="70dp"
             android:layout_gravity="center"
             android:gravity="center"
-            android:text="¿AQUI ES DONDE VA LA PREGUNTA A PREGUNTAR?"
-            android:textColor="#000080"
-            android:textSize="20sp"
+            android:text="Pregunta"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
@@ -175,7 +183,7 @@
             android:layout_height="wrap_content"
             android:layout_marginEnd="44dp"
             android:text="Aciertos: 0"
-            android:textColor="#000080"
+            android:textColor="#FFFFFF"
             android:textSize="15sp"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="@id/score_question"
@@ -190,7 +198,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Fallos: 0"
-            android:textColor="#000080"
+            android:textColor="#FFFFFF"
             android:textSize="15sp"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
@@ -205,7 +213,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Puntuación actual: 0"
-            android:textColor="#000080"
+            android:textColor="#FFFFFF"
             android:textSize="15sp"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
@@ -219,8 +227,8 @@
             android:id="@+id/title_questions"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Pegunta n/m"
-            android:textColor="#000080"
+            android:text="Pregunta n/m"
+            android:textColor="#FFFFFF"
             android:textSize="35sp"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
@@ -252,8 +260,8 @@
             app:layout_constraintHorizontal_bias="0.115"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
-            app:layout_constraintVertical_bias="0.113"
-            app:srcCompat="@drawable/home" />
+            app:layout_constraintVertical_bias="0.1"
+            app:srcCompat="@drawable/casa" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 

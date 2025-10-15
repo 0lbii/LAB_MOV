@@ -5,7 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/white_background"
+    android:background="@drawable/background"
 
     tools:context=".homeActivity">
 
@@ -16,7 +16,7 @@
         android:text="¡Ponte a prueba! Tema: móviles"
         android:gravity="center"
         android:layout_gravity="center"
-        android:textColor="#000080"
+        android:textColor="#FFFFFF"
         android:textSize="35sp"
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -38,18 +38,21 @@
         app:layout_constraintVertical_bias="0.499"
         app:lottie_autoPlay="true"
         app:lottie_loop="true"
-        app:lottie_rawRes="@raw/homeanimation" />
+        app:lottie_rawRes="@raw/quizz" />
 
     <Button
         android:id="@+id/button_toquizz"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_width="200dp"
+        android:layout_height="80dp"
         android:layout_centerInParent="true"
         android:text="Empezar"
+        android:textSize="24sp"
+        android:backgroundTint="#FF8C00"
+        android:textColor="#FFFFFF"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.729" />
+        app:layout_constraintVertical_bias="0.85" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

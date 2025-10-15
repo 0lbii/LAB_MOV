@@ -7,7 +7,7 @@ public class QuestionAnswer {
             "¿Cuál de todos es el móvil de iCarly?", // Pregunta 2 (imagen)
             "question3", // Pregunta 3 (imagen)
             "question4" , // Pregunta 4 (imagen)
-            "¿Cuál de los siguientes sistemas operativos móviles fue desarrollado por Google?"
+            "¿Qué sistema operativo móvil fue desarrollado por Google?"
     };
 
     public static String[][] choices = {
@@ -17,11 +17,11 @@ public class QuestionAnswer {
             // Opciones para la Pregunta 2 (imágenes)
             {"pearphone", "answer2brown", "nswer2green", "nswer2purple"},
 
-            // Opciones para la Pregunta 3 (números con imagen)
-            {"64", "14", "19", "74"},
+            // Opciones para la Pregunta 3 (imágenes)
+            {"USB-C", "MicroUSB", "Lightning", "Ninguno de los anteriores"},
 
             // Opciones para la Pregunta 4 (imágenes)
-            {"answer412", "answer416", "answer47", "answer48"},
+            {"Modo avión activado", "El teléfono está cargando", "Batería baja", "Bluetooth conectado"},
 
             // Opciones para la Pregunta 5 (texto)
             {"iOS", "Android", "HarmonyOS", "Windows Phone"}
@@ -30,7 +30,7 @@ public class QuestionAnswer {
     public static String[] correctAnswers = {
             "Manzana",
             "pearphone",
-            "74",
+            "USB-C",
             "answer412",
             "Android"
     };
