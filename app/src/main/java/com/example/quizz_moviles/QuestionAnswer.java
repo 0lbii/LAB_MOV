@@ -5,9 +5,9 @@ public class QuestionAnswer {
     public static String[] questions = {
             "¿Cuál es el logotipo característico de iOS?", // Pregunta 1 (texto)
             "¿Cuál de todos es el móvil de iCarly?", // Pregunta 2 (imagen)
-            "question3", // Pregunta 3 (imagen)
-            "question4" , // Pregunta 4 (imagen)
-            "¿Qué sistema operativo móvil fue desarrollado por Google?"
+            "conector", // Pregunta 3 (imagen)
+            "bateria" , // Pregunta 4 (imagen)
+            "¿SO desarrollado por Google?"
     };
 
     public static String[][] choices = {
@@ -15,13 +15,13 @@ public class QuestionAnswer {
             {"Plátano", "Brocoli", "Berenjena", "Manzana"},
 
             // Opciones para la Pregunta 2 (imágenes)
-            {"pearphone", "answer2brown", "nswer2green", "nswer2purple"},
+            {"pearphone", "movil1", "movil2", "movil3"},
 
             // Opciones para la Pregunta 3 (imágenes)
-            {"USB-C", "MicroUSB", "Lightning", "Ninguno de los anteriores"},
+            {"Conector USB-C", "Conector HDMI", "Conector DIN", "Ninguno de los anteriores"},
 
             // Opciones para la Pregunta 4 (imágenes)
-            {"Modo avión activado", "El teléfono está cargando", "Batería baja", "Bluetooth conectado"},
+            {"Modo avión activado", "Teléfono cargando", "Batería baja", "Bluetooth conectado"},
 
             // Opciones para la Pregunta 5 (texto)
             {"iOS", "Android", "HarmonyOS", "Windows Phone"}
@@ -31,7 +31,7 @@ public class QuestionAnswer {
             "Manzana",
             "pearphone",
             "USB-C",
-            "answer412",
+            "Teléfono cargando",
             "Android"
     };
 
@@ -72,8 +72,8 @@ public class QuestionAnswer {
     public static int getQuestionImage(int index) {
 
         switch (index) {
-            case 2: return R.drawable.question3; // Reemplaza con la imagen real
-            case 3: return R.drawable.question4; // Reemplaza con la imagen real
+            case 2: return R.drawable.conector; // Reemplaza con la imagen real
+            case 3: return R.drawable.bateria; // Reemplaza con la imagen real
             default: return 0; // Sin imagen
         }
     }
@@ -89,7 +89,7 @@ public class QuestionAnswer {
 
     public static int getChoiceImage2(int index) {
         switch (index) {
-            case 1: return R.drawable.answer2brown; // Imagen para opción 2 de la pregunta 2
+            case 1: return R.drawable.movil1; // Imagen para opción 2 de la pregunta 2
             case 3: return R.drawable.answer416; // Imagen para opción 2 de la pregunta 4
             default: return 0;
         }
@@ -97,7 +97,7 @@ public class QuestionAnswer {
 
     public static int getChoiceImage3(int index) {
         switch (index) {
-            case 1: return R.drawable.nswer2green; // Imagen para opción 3 de la pregunta 2
+            case 1: return R.drawable.movil2; // Imagen para opción 3 de la pregunta 2
             case 3: return R.drawable.answer47; // Imagen para opción 3 de la pregunta 4
             default: return 0;
         }
@@ -105,7 +105,7 @@ public class QuestionAnswer {
 
     public static int getChoiceImage4(int index) {
         switch (index) {
-            case 1: return R.drawable.nswer2purple; // Imagen para opción 4 de la pregunta 2
+            case 1: return R.drawable.movil3; // Imagen para opción 4 de la pregunta 2
             case 3: return R.drawable.answer48; // Imagen para opción 4 de la pregunta 4
             default: return 0;
         }
