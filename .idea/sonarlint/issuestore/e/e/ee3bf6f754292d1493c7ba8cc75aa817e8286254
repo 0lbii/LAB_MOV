@@ -1,0 +1,25 @@
+
+“
+java:S1192"KDefine a constant instead of duplicating this literal "nswer2pink" 3 times.(‹ÀÃ…øÿÿÿÿ8Öğ„°ª2J$a5435b95-8b63-4d1d-aca9-434a2865ca03
+
+java:S1192"JDefine a constant instead of duplicating this literal "answer412" 3 times.(òõö­8âŸ¶¯ª2J$86c41212-b055-4754-91d1-731c56a2152e
+˜
+java:S1104"UMake questions a static final constant or non-public and provide accessors if needed.(©±íï8³Éİ›§2J$42582afc-0157-4365-83bb-7b859c7872c0
+•
+java:S1104"SMake choices a static final constant or non-public and provide accessors if needed.(™Œü/8åŸ¶¯ª2J$c0bef0cb-93b1-41aa-a150-385d09252706
+¢
+java:S1104"ZMake correctAnswers a static final constant or non-public and provide accessors if needed.(¸ìÙ©úÿÿÿÿ8æŸ¶¯ª2J$53ecb747-f995-4989-84c3-25d9d92d5c30
+r
+java:S1444"/Make this "public static questions" field final(©±íï8´Éİ›§2J$0cdcb154-06b2-4600-9406-e88d431df3ea
+o
+java:S1444"-Make this "public static choices" field final(™Œü/8çŸ¶¯ª2J$e59a7714-0bd0-48d4-84bc-47dbf3ba4659
+|
+java:S1444"4Make this "public static correctAnswers" field final(¸ìÙ©úÿÿÿÿ8çŸ¶¯ª2J$71c8d1c0-319e-4d8a-8c24-9b6ed891756b
+`
+java:S2386"Make this member "protected".(©±íï8½Éİ›§2J$56ee0cc9-a904-40c4-b0d9-6399a7d8fccd
+_
+java:S2386"Make this member "protected".(™Œü/8÷Ÿ¶¯ª2J$099b2526-55e1-49a6-85ae-09373c2fbc6a
+e
+java:S2386"Make this member "protected".(¸ìÙ©úÿÿÿÿ8÷Ÿ¶¯ª2J$3a8d6ee9-d1e1-435f-b02f-17c1ae3c42f2
+}
+java:S1118":Add a private constructor to hide the implicit public one.(§—ë¶8¾Éİ›§2J$e6dbd3e4-423c-48da-bb47-f72131a56f9d

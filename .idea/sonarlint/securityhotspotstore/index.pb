@@ -1,0 +1,25 @@
+
+t
+Dapp/src/main/java/com/example/paularuizrubio_quizz/MainActivity.java,d\3\d3238ab34efe143c25da6a3c182b24ac7ba81886
+{
+Kapp/src/main/java/com/example/paularuizrubio_quizz/loadingHomeActivity.java,b\8\b8aa742d24f5741066089b85ac5ab432eca1f5ef
+t
+Dapp/src/main/java/com/example/paularuizrubio_quizz/homeActivity.java,d\d\ddbf8379e18b1f40b4d136b2a8d0d4dc0eb59a95
+u
+Eapp/src/main/java/com/example/paularuizrubio_quizz/scoreActivity.java,a\7\a732fc894837a65e4384bced74896bb0c26f03c6
+D
+app/build.gradle.kts,d\2\d2a4383452aad84a18429a5844d31330a012a9e6
+@
+build.gradle.kts,d\b\dbcff70658daf80b53ce624f6adcaa529df5ed8d
+v
+Fapp/src/main/java/com/example/paularuizrubio_quizz/QuestionAnswer.java,e\e\ee3bf6f754292d1493c7ba8cc75aa817e8286254
+A
+gradle.properties,2\a\2afbb999f001938c88fa43fc2ef52abf0f8213e4
+P
+ app/src/main/AndroidManifest.xml,8\c\8c55c3ccc257e5907959013f99656e4c8ec3903e
+w
+Gapp/src/main/java/com/example/paularuizrubio_quizz/QuestionAdapter.java,3\e\3e1338f2c507b1a878d53b75df35d80c855a2929
+t
+Dapp/src/main/java/com/example/paularuizrubio_quizz/QuestionItem.java,0\f\0fcddfe167ced32184350b3bf847199b8b109c25
+v
+Fapp/src/main/java/com/example/paularuizrubio_quizz/OptionsAdapter.java,6\b\6b2c9e0670697fb04ca053321aaea6f6becd1e0f
