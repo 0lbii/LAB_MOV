@@ -7,19 +7,36 @@
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"
-        android:label="@string/app_name"
+        android:label="Quiz de Móviles"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.QuizMoviles">
+        android:theme="@style/Theme.Quizz"
+        tools:targetApi="31">
+
+        <!-- Nueva pantalla de carga (como punto de inicio) -->
         <activity
-            android:name=".MainActivity"
-            android:exported="true">
+            android:name="com.example.quizz_moviles.loadingHomeActivity"
+            android:exported="true"> <!-- Se exporta como pantalla inicial -->
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-    </application>
 
+        <!-- Actividad principal -->
+        <activity
+            android:name="com.example.quizz_moviles.MainActivity"
+            android:exported="false" />
+
+        <!-- Otras actividades -->
+        <activity
+            android:name="com.example.quizz_moviles.scoreActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.quizz_moviles.homeActivity"
+            android:exported="false" />
+
+
+
+    </application>
 </manifest>
