@@ -17,6 +17,7 @@
         android:id="@+id/questionImageView"
         android:layout_width="match_parent"
         android:layout_height="200dp"
+        android:contentDescription="@string/todo3"
         android:visibility="gone" />
 
     <!-- Imagen de la respuesta correcta -->
@@ -24,6 +25,7 @@
         android:id="@+id/choiceImageView"
         android:layout_width="match_parent"
         android:layout_height="200dp"
+        android:contentDescription="@string/todo4"
         android:visibility="gone" />
 
     <!-- Textos de las opciones (solo se mostrará el texto de la correcta) -->
