@@ -30,18 +30,18 @@ public class QuestionAnswer {
     public static String[] correctAnswers = {
             "Manzana",
             "pearphone",
-            "USB-C",
+            "Conector USB-C",
             "Teléfono cargando",
             "Android"
     };
 
     // Métodos para verificar si se trata de una imagen
-    public static boolean isImageQuestion(int index) { // Preguntas 3 y 4 son imágenes
+    public static boolean isImageQuestion(int index) { // Preguntas 3 y 4 la pregunta es una imagen
         return index == 2 || index == 3;
     }
 
-    public static boolean isImageAnswer(int index) { // Preguntas 2 y 4 las opciones son imágenes
-        return index == 1 || index == 3;
+    public static boolean isImageAnswer(int index) { // Pregunta 2 las opciones son imágenes
+        return index == 1;
     }
 
     public static String getQuestion(int index) {

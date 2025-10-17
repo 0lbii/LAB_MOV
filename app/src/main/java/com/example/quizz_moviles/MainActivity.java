@@ -6,6 +6,8 @@ import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
 import android.widget.ImageView;
+import android.widget.RadioButton;
+import android.widget.RadioGroup;
 import android.widget.TextView;
 import android.content.Intent;
 
@@ -24,6 +26,9 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
 
     int correctAnswers = 0;
     int wrongAnswers = 0;
+
+    RadioGroup radioGroup;
+    RadioButton radio1, radio2, radio3, radio4;
 
 
     @Override
@@ -68,6 +73,14 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         ansImC.setOnClickListener(this);
         ansImD.setOnClickListener(this);
 
+        // Para las opciones de radio button
+        radioGroup = findViewById(R.id.choices_radiogroup);
+        radio1 = findViewById(R.id.radio_button1);
+        radio2 = findViewById(R.id.radio_button2);
+        radio3 = findViewById(R.id.radio_button3);
+        radio4 = findViewById(R.id.radio_button4);
+
+
         scoreTextView = findViewById(R.id.score_question);
 
         loadQuestion();
@@ -78,7 +91,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         TextView titleQuestionsTextView = findViewById(R.id.title_questions);
         titleQuestionsTextView.setText("Pregunta " + (currentQuestionIndex + 1) + "/" + totalQuestions);
 
-
+        // Mostrar texto o imagen de la pregunta
         if (QuestionAnswer.isImageQuestion(currentQuestionIndex)) {
             questionTextView.setVisibility(View.GONE);
             questionImageView.setVisibility(View.VISIBLE);
@@ -89,6 +102,38 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
             questionTextView.setText(QuestionAnswer.getQuestion(currentQuestionIndex));
         }
 
+        // Mostrar RadioButtons solo en la pregunta 4 (índice 3)
+        if (currentQuestionIndex == 3) {
+            // Ocultar botones normales
+            ansA.setVisibility(View.GONE);
+            ansB.setVisibility(View.GONE);
+            ansC.setVisibility(View.GONE);
+            ansD.setVisibility(View.GONE);
+
+            // Ocultar las imágenes de respuesta si estaban visibles
+            ansImA.setVisibility(View.GONE);
+            ansImB.setVisibility(View.GONE);
+            ansImC.setVisibility(View.GONE);
+            ansImD.setVisibility(View.GONE);
+
+            // Mostrar RadioGroup
+            radioGroup.setVisibility(View.VISIBLE);
+
+            // Asignar textos a los RadioButtons
+            radio1.setText(QuestionAnswer.getChoice1(currentQuestionIndex));
+            radio2.setText(QuestionAnswer.getChoice2(currentQuestionIndex));
+            radio3.setText(QuestionAnswer.getChoice3(currentQuestionIndex));
+            radio4.setText(QuestionAnswer.getChoice4(currentQuestionIndex));
+
+            // Desmarcar cualquier selección previa
+            radioGroup.clearCheck();
+            return; // salir del metodo, no seguir con el resto
+        } else {
+            // Ocultar RadioButtons en las demás preguntas
+            radioGroup.setVisibility(View.GONE);
+        }
+
+        // Mostrar imágenes o botones de texto según el tipo de respuesta
         if (QuestionAnswer.isImageAnswer(currentQuestionIndex)) {
             ansA.setVisibility(View.GONE);
             ansB.setVisibility(View.GONE);
@@ -124,6 +169,23 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
 
     @Override
     public void onClick(View view) {
+        // Pregunta 4 con RadioButtons
+        if (currentQuestionIndex == 3) {
+            int selectedId = radioGroup.getCheckedRadioButtonId();
+
+            if (selectedId == -1) {
+                // No se ha seleccionado nada, no hacemos nada
+                return;
+            }
+
+            RadioButton selectedRadioButton = findViewById(selectedId);
+            selectedAnswer = selectedRadioButton.getText().toString();
+
+            checkAnswer();
+            return; // salimos del metodo, no seguimos con los demás casos
+        }
+
+        // Si la pregunta usa imágenes como respuestas
         if (QuestionAnswer.isImageAnswer(currentQuestionIndex)) {
             if (view.getId() == R.id.answer_image1) {
                 selectedAnswer = String.valueOf(QuestionAnswer.getChoiceImage1(currentQuestionIndex));
@@ -134,7 +196,9 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
             } else if (view.getId() == R.id.answer_image4) {
                 selectedAnswer = String.valueOf(QuestionAnswer.getChoiceImage4(currentQuestionIndex));
             }
-        } else {
+        }
+        // Si la pregunta usa botones de texto normales
+        else {
             if (view.getId() == R.id.answer_button1) {
                 selectedAnswer = ansA.getText().toString();
             } else if (view.getId() == R.id.answer_button2) {
@@ -148,6 +212,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
 
         checkAnswer();
     }
+
 
     private void checkAnswer() {
         String correctAnswer = QuestionAnswer.getCorrectAnswer(currentQuestionIndex);
