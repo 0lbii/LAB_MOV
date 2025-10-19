@@ -21,7 +21,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
     ImageView ansImA, ansImB, ansImC, ansImD;
 
     int score = 0; // Puntuación inicial en 0
-    int totalQuestions = QuestionAnswer.getNumberQuestions();
+    final int totalQuestions = QuestionAnswer.getNumberQuestions();
     int currentQuestionIndex = 0;
     String selectedAnswer = "";
 

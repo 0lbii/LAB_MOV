@@ -38,7 +38,7 @@ public class OptionsAdapter extends RecyclerView.Adapter<OptionsAdapter.ViewHold
     }
 
     public static class ViewHolder extends RecyclerView.ViewHolder {
-        ImageView optionImageView;
+        final ImageView optionImageView;
 
         public ViewHolder(View itemView) {
             super(itemView);

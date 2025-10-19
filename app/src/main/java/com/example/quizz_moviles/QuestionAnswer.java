@@ -2,7 +2,7 @@ package com.example.quizz_moviles;
 
 public class QuestionAnswer {
 
-    public static String[] questions = {
+    public static final String[] questions = {
             "¿Cuál es el logotipo característico de iOS?", // Pregunta 1 (texto)
             "¿Cuál de todos es el móvil de iCarly?", // Pregunta 2 (imagen)
             "conector", // Pregunta 3 (imagen)
@@ -10,7 +10,7 @@ public class QuestionAnswer {
             "¿SO desarrollado por Google?" // Pregunta 5 (texto)
     };
 
-    public static String[][] choices = {
+    public static final String[][] choices = {
             // Opciones para la Pregunta 1 (texto)
             {"Plátano", "Brocoli", "Berenjena", "Manzana"},
 
@@ -27,7 +27,7 @@ public class QuestionAnswer {
             {"iOS", "Android", "HarmonyOS", "Windows Phone"}
     };
 
-    public static String[] correctAnswers = {
+    public static final String[] correctAnswers = {
             "Manzana",
             "pearphone",
             "Conector USB-C",
@@ -80,10 +80,10 @@ public class QuestionAnswer {
 
     public static int getChoiceImage1(int index) {
 
-        switch (index) {
-            case 1: return R.drawable.pearphone; // Imagen para opción 1 de la pregunta 2
-            default: return 0; // Sin imagen
+        if (index == 1) {
+            return R.drawable.pearphone; // Imagen para opción 1 de la pregunta 2
         }
+        return 0; // Sin imagen
     }
 
     public static int getChoiceImage2(int index) {

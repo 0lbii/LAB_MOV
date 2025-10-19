@@ -3,10 +3,10 @@ package com.example.quizz_moviles;
 import java.util.List;
 
 public class QuestionItem {
-    private String questionText;
-    private int questionImageResId; // Imagen de la pregunta
-    private List<Integer> optionImages; // Si usas múltiples opciones, puedes eliminar esto si no lo necesitas
-    private int correctAnswerImageResId; // Imagen de la respuesta correcta
+    private final String questionText;
+    private final int questionImageResId; // Imagen de la pregunta
+    private final List<Integer> optionImages; // Si usas múltiples opciones, puedes eliminar esto si no lo necesitas
+    private final int correctAnswerImageResId; // Imagen de la respuesta correcta
 
     // Constructor para preguntas con imagen de respuesta correcta
     public QuestionItem(String questionText, int questionImageResId, List<Integer> optionImages, int correctAnswerImageResId) {

@@ -12,8 +12,8 @@ import java.util.List;
 
 public class QuestionAdapter extends BaseAdapter {
 
-    private Context context;
-    private List<QuestionItem> questionItems;
+    private final Context context;
+    private final List<QuestionItem> questionItems;
 
     public QuestionAdapter(Context context, List<QuestionItem> questionItems) {
         this.context = context;

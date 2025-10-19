@@ -2,5 +2,4 @@
     <style name="Base.Theme.Quizz" parent="Theme.Material3.DayNight.NoActionBar">
     </style>
     <style name="Theme.Quizz" parent="Base.Theme.Quizz" />
-    <color name="quizz_primary">#FF9800</color>
 </resources>

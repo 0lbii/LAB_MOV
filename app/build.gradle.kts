@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace = "com.example.quizz_moviles"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.quizz_moviles"

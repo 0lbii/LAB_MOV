@@ -3,7 +3,6 @@ package com.example.quizz_moviles;
 import android.annotation.SuppressLint;
 import android.content.Intent;
 import android.os.Bundle;
-import android.view.View;
 import android.widget.ImageView;
 import android.widget.ListView;
 import android.widget.TextView;
@@ -29,13 +28,10 @@ public class scoreActivity extends AppCompatActivity {
         ListView questionListView = findViewById(R.id.questionListView);
         ImageView homeButton = findViewById(R.id.homeButton);
 
-        homeButton.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                Intent intent = new Intent(scoreActivity.this, homeActivity.class);
-                startActivity(intent);
-                finish();
-            }
+        homeButton.setOnClickListener(v -> {
+            Intent intent = new Intent(scoreActivity.this, homeActivity.class);
+            startActivity(intent);
+            finish();
         });
 
         int score = getIntent().getIntExtra("SCORE", 0);
