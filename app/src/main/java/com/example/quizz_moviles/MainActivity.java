@@ -2,6 +2,7 @@ package com.example.quizz_moviles;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import android.annotation.SuppressLint;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
@@ -39,13 +40,10 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         // Encontrar la ImageView por ID
         ImageView homeIcon = findViewById(R.id.homeIcon);
         // Configurar el OnClickListener para redirigir a homeActivity
-        homeIcon.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                // Redirigir a homeActivity
-                Intent intent = new Intent(MainActivity.this, homeActivity.class);
-                startActivity(intent);
-            }
+        homeIcon.setOnClickListener(v -> {
+            // Redirigir a homeActivity
+            Intent intent = new Intent(MainActivity.this, homeActivity.class);
+            startActivity(intent);
         });
 
         questionTextView = findViewById(R.id.question_question);
@@ -86,6 +84,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         loadQuestion();
     }
 
+    @SuppressLint("SetTextI18n")
     private void loadQuestion() {
         // Actualizar el título de la pregunta
         TextView titleQuestionsTextView = findViewById(R.id.title_questions);
@@ -261,6 +260,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
     }
 
 
+    @SuppressLint("SetTextI18n")
     private void updateScoreDisplay() {
         TextView correctAnswersTextView = findViewById(R.id.correct_answers);
         TextView wrongAnswersTextView = findViewById(R.id.wrong_answers);

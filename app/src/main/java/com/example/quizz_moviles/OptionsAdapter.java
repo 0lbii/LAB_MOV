@@ -12,8 +12,8 @@ import java.util.List;
 
 public class OptionsAdapter extends RecyclerView.Adapter<OptionsAdapter.ViewHolder> {
 
-    private List<Integer> optionImages;
-    private Context context;
+   private final List<Integer> optionImages;
+    private final Context context;
 
     public OptionsAdapter(Context context, List<Integer> optionImages) {
         this.context = context;

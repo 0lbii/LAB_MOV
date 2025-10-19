@@ -1,5 +1,6 @@
 package com.example.quizz_moviles;
 
+import android.annotation.SuppressLint;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
@@ -15,10 +16,7 @@ import java.util.ArrayList;
 
 public class scoreActivity extends AppCompatActivity {
 
-    private TextView scoreTextView;
-    private ListView questionListView;
-    private ImageView homeButton;
-
+    @SuppressLint("SetTextI18n")
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -27,9 +25,9 @@ public class scoreActivity extends AppCompatActivity {
         LottieAnimationView lottieAnimationView = findViewById(R.id.lottieAnimationView);
         lottieAnimationView.playAnimation();
 
-        scoreTextView = findViewById(R.id.scoreTextView);
-        questionListView = findViewById(R.id.questionListView);
-        homeButton = findViewById(R.id.homeButton);
+        TextView scoreTextView = findViewById(R.id.scoreTextView);
+        ListView questionListView = findViewById(R.id.questionListView);
+        ImageView homeButton = findViewById(R.id.homeButton);
 
         homeButton.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -41,9 +39,9 @@ public class scoreActivity extends AppCompatActivity {
         });
 
         int score = getIntent().getIntExtra("SCORE", 0);
-        int totalQuestions = getIntent().getIntExtra("TOTAL_QUESTIONS", 0);
+        @SuppressLint("SetTextI18n") int totalQuestions = getIntent().getIntExtra("TOTAL_QUESTIONS", 0);
 
-        scoreTextView.setText("Puntuación: " + score + " sobre " + 3*totalQuestions);
+        scoreTextView.setText("Punctuacion: " + score + " sobre " + 3*totalQuestions);
 
         // Crear la lista de preguntas y respuestas
         ArrayList<QuestionItem> questionItems = new ArrayList<>();

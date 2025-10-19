@@ -14,5 +14,24 @@
     <string name="todo2">TODO</string>
     <string name="todo3">TODO</string>
     <string name="todo4">TODO</string>
+    <string name="puntuaci_n_actual_0">Puntuación actual: 0</string>
+    <string name="descripci_n_de_imagen_4">Descripción de imagen 4</string>
+    <string name="descripci_n_de_imagen_1">Descripción de imagen 1</string>
+    <string name="opci_n_1">Opción 1</string>
+    <string name="opci_n_2">Opción 2</string>
+    <string name="opci_n_3">Opción 3</string>
+    <string name="respuesta_1">Respuesta 1</string>
+    <string name="descripci_n_de_imagen_2">Descripción de imagen 2</string>
+    <string name="respuesta_3">Respuesta 3</string>
+    <string name="respuesta_4">Respuesta 4</string>
+    <string name="descripci_n_de_imagen_4_">Descripción de imagen 4</string>
+    <string name="pregunta_n_m">Pregunta n/m</string>
+    <string name="fallos_0">Fallos: 0</string>
+    <string name="aciertos_0">Aciertos: 0</string>
+    <string name="pregunta">Pregunta</string>
+    <string name="opci_n_4">Opción 4</string>
+    <string name="respuesta_2">Respuesta 2</string>
+    <string name="descripci_n_de_imagen_3">Descripción de imagen 3</string>
+    <string name="cargando">Cargando...</string>
 
 </resources>

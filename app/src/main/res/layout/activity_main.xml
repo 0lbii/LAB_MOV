@@ -47,7 +47,7 @@
                         android:layout_width="147dp"
                         android:layout_height="87dp"
                         android:layout_weight="1"
-                        android:contentDescription="Descripción de imagen 4"
+                        android:contentDescription="@string/descripci_n_de_imagen_4"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintEnd_toEndOf="parent"
                         app:layout_constraintHorizontal_bias="0.936"
@@ -60,7 +60,7 @@
                         android:layout_width="156dp"
                         android:layout_height="89dp"
                         android:layout_weight="1"
-                        android:contentDescription="Descripción de imagen 1"
+                        android:contentDescription="@string/descripci_n_de_imagen_1"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintEnd_toStartOf="@+id/answer_image2"
                         app:layout_constraintHorizontal_bias="0.516"
@@ -80,7 +80,7 @@
                         android:layout_width="148dp"
                         android:layout_height="85dp"
                         android:layout_weight="1"
-                        android:contentDescription="Descripción de imagen 2"
+                        android:contentDescription="@string/descripci_n_de_imagen_2"
                         app:layout_constraintBottom_toTopOf="@+id/answer_image4"
                         app:layout_constraintEnd_toEndOf="parent"
                         app:layout_constraintHorizontal_bias="0.939"
@@ -93,7 +93,7 @@
                         android:layout_width="165dp"
                         android:layout_height="84dp"
                         android:layout_weight="1"
-                        android:contentDescription="Descripción de imagen 3"
+                        android:contentDescription="@string/descripci_n_de_imagen_3"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintEnd_toStartOf="@+id/answer_image4"
                         app:layout_constraintHorizontal_bias="0.566"
@@ -118,7 +118,7 @@
                     android:layout_marginBottom="8dp"
                     android:backgroundTint="#FF8C00"
                     android:textColor="#FFFFFF"
-                    android:text="Respuesta 1" />
+                    android:text="@string/respuesta_1" />
 
                 <Button
                     android:id="@+id/answer_button2"
@@ -127,7 +127,7 @@
                     android:layout_marginBottom="8dp"
                     android:backgroundTint="#FF8C00"
                     android:textColor="#FFFFFF"
-                    android:text="Respuesta 2" />
+                    android:text="@string/respuesta_2" />
 
                 <Button
                     android:id="@+id/answer_button3"
@@ -136,7 +136,7 @@
                     android:layout_marginBottom="8dp"
                     android:backgroundTint="#FF8C00"
                     android:textColor="#FFFFFF"
-                    android:text="Respuesta 3" />
+                    android:text="@string/respuesta_3" />
 
                 <Button
                     android:id="@+id/answer_button4"
@@ -144,7 +144,7 @@
                     android:layout_height="wrap_content"
                     android:backgroundTint="#FF8C00"
                     android:textColor="#FFFFFF"
-                    android:text="Respuesta 4" />
+                    android:text="@string/respuesta_4" />
             </LinearLayout>
 
             <!-- RadioButton (para la pregunta 4) -->
@@ -162,7 +162,7 @@
                     android:id="@+id/radio_button1"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Opción 1"
+                    android:text="@string/opci_n_1"
                     android:background="@drawable/radio_button_bg"
                     android:textColor="#FFFFFF"
                     android:onClick="onClick"
@@ -174,7 +174,7 @@
                     android:id="@+id/radio_button2"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Opción 2"
+                    android:text="@string/opci_n_2"
                     android:background="@drawable/radio_button_bg"
                     android:textColor="#FFFFFF"
                     android:onClick="onClick"
@@ -186,7 +186,7 @@
                     android:id="@+id/radio_button3"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Opción 3"
+                    android:text="@string/opci_n_3"
                     android:background="@drawable/radio_button_bg"
                     android:textColor="#FFFFFF"
                     android:onClick="onClick"
@@ -198,7 +198,7 @@
                     android:id="@+id/radio_button4"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Opción 4"
+                    android:text="@string/opci_n_4"
                     android:background="@drawable/radio_button_bg"
                     android:textColor="#FFFFFF"
                     android:onClick="onClick"
@@ -215,7 +215,7 @@
             android:layout_height="70dp"
             android:layout_gravity="center"
             android:gravity="center"
-            android:text="Pregunta"
+            android:text="@string/pregunta"
             android:textColor="#FFFFFF"
             android:textSize="30sp"
             android:textStyle="bold"
@@ -243,7 +243,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginEnd="44dp"
-            android:text="Aciertos: 0"
+            android:text="@string/aciertos_0"
             android:textColor="#FFFFFF"
             android:textSize="15sp"
             android:textStyle="bold"
@@ -258,7 +258,7 @@
             android:id="@+id/wrong_answers"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Fallos: 0"
+            android:text="@string/fallos_0"
             android:textColor="#FFFFFF"
             android:textSize="15sp"
             android:textStyle="bold"
@@ -273,7 +273,7 @@
             android:id="@+id/score_question"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Puntuación actual: 0"
+            android:text="@string/puntuaci_n_actual_0"
             android:textColor="#FFFFFF"
             android:textSize="15sp"
             android:textStyle="bold"
@@ -288,7 +288,7 @@
             android:id="@+id/title_questions"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Pregunta n/m"
+            android:text="@string/pregunta_n_m"
             android:textColor="#FFFFFF"
             android:textSize="35sp"
             android:textStyle="bold"
@@ -304,7 +304,7 @@
             android:layout_width="182dp"
             android:layout_height="117dp"
             android:layout_weight="1"
-            android:contentDescription="Descripción de imagen 4"
+            android:contentDescription="@string/descripci_n_de_imagen_4_"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintHorizontal_bias="0.454"
