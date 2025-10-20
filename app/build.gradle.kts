@@ -9,7 +9,7 @@ android {
     defaultConfig {
         applicationId = "com.example.quizz_moviles"
         minSdk = 24
-        targetSdk = 34
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
 

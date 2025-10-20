@@ -17,7 +17,6 @@
         app:layout_constraintTop_toTopOf="parent">
 
         <FrameLayout
-            android:id="@+id/frameLayout"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:padding="16dp"
@@ -104,7 +103,6 @@
 
             <!-- Botones superpuestos sobre las imágenes -->
             <LinearLayout
-                android:id="@+id/choices_layout"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
