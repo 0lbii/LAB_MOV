@@ -5,8 +5,8 @@ public class QuestionAnswer {
     public static final String[] questions = {
             "¿Cuál es el logotipo característico de iOS?", // Pregunta 1 (texto)
             "¿Cuál de todos es el móvil de iCarly?", // Pregunta 2 (imagen)
-            "conector", // Pregunta 3 (imagen)
-            "bateria" , // Pregunta 4 (imagen)
+            "¿Qué tipo de conector es?", // Pregunta 3 (imagen)
+            "¿Qué indica este símbolo?" , // Pregunta 4 (imagen)
             "¿SO desarrollado por Google?" // Pregunta 5 (texto)
     };
 
