@@ -4,29 +4,36 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-
     tools:context=".homeActivity">
 
     <TextView
-        android:layout_width="298dp"
-        android:layout_height="98dp"
+        android:id="@+id/home_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
         android:text="@string/title_home"
         android:gravity="center"
         android:layout_gravity="center"
-        android:textColor="#FFFFFF"
+        android:textColor="#000000"
         android:textSize="35sp"
         android:textStyle="bold"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.495"
+        android:layout_marginTop="60dp"
+        android:layout_marginHorizontal="16dp"
+        tools:ignore="TextContrastCheck"
+
+        app:layout_constraintBottom_toBottomOf="@+id/lottieAnimationView"
         app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintHorizontal_bias="0.495"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.189" />
+        app:layout_constraintVertical_bias="0.189"
+        app:layout_constraintVertical_chainStyle="packed" />
 
     <com.airbnb.lottie.LottieAnimationView
         android:id="@+id/lottieAnimationView"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        tools:ignore="ImageContrastCheck"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.497"
@@ -43,9 +50,10 @@
         android:layout_height="80dp"
         android:layout_centerInParent="true"
         android:text="@string/start_button"
+        tools:ignore="TextContrastCheck"
         android:textSize="24sp"
         android:backgroundTint="#FF8C00"
-        android:textColor="#FFFFFF"
+        android:textColor="#000000"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
