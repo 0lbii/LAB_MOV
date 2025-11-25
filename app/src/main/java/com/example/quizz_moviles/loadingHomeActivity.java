@@ -2,24 +2,35 @@ package com.example.quizz_moviles;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.os.Handler;
 
 import androidx.appcompat.app.AppCompatActivity;
 
 public class loadingHomeActivity extends AppCompatActivity {
-
-    private static final int LOADING_TIME = 3000; // Tiempo de carga de 3 segundos
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_loading_home); // Cargar el layout XML de la pantalla de carga
 
-        // Simular la pantalla de carga y luego pasar a la MainActivity
-        new Handler().postDelayed(() -> {
-            Intent intent = new Intent(loadingHomeActivity.this, homeActivity.class);
-            startActivity(intent);
-            finish(); // Finalizar la actividad para que no se pueda regresar a ella
-        }, LOADING_TIME);
+        // Cargar BD en background
+        new Thread(() -> {
+
+            // Insertar datos si la tabla está vacía
+            InitialDataLoader.load(loadingHomeActivity.this);
+
+            // Recuperar preguntas (solo para asegurar que la BD está lista)
+            DatabaseClient.getInstance(this)
+                    .getAppDatabase()
+                    .questionDao()
+                    .getAll();
+
+            // Cuando termine, ir a homeActivity
+            runOnUiThread(() -> {
+                Intent intent = new Intent(loadingHomeActivity.this, homeActivity.class);
+                startActivity(intent);
+                finish();
+            });
+
+        }).start();
     }
 }

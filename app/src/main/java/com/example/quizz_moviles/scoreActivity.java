@@ -11,7 +11,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.airbnb.lottie.LottieAnimationView;
 
-import java.util.ArrayList;
+import java.util.List;
 
 public class scoreActivity extends AppCompatActivity {
 
@@ -35,30 +35,20 @@ public class scoreActivity extends AppCompatActivity {
         });
 
         int score = getIntent().getIntExtra("SCORE", 0);
-        @SuppressLint("SetTextI18n") int totalQuestions = getIntent().getIntExtra("TOTAL_QUESTIONS", 0);
+        int totalQuestions = getIntent().getIntExtra("TOTAL_QUESTIONS", 0);
 
-        scoreTextView.setText("Punctuacion: " + score + " sobre " + 3*totalQuestions);
+        // Mostrar puntuación
+        scoreTextView.setText("Puntuación: " + score + " de " + (3 * totalQuestions));
 
-        // Crear la lista de preguntas y respuestas
-        ArrayList<QuestionItem> questionItems = new ArrayList<>();
-        for (int i = 0; i < QuestionAnswer.getNumberQuestions(); i++) {
-            String question = QuestionAnswer.getQuestion(i);
-            String correctAnswer = QuestionAnswer.getCorrectAnswer(i);
-            int questionImageResId = QuestionAnswer.getQuestionImage(i); // Obteniendo la imagen de la pregunta
+        // Recuperar las preguntas desde Room
+        List<Question> questions =
+                DatabaseClient.getInstance(this)
+                        .getAppDatabase()
+                        .questionDao()
+                        .getAll();
 
-
-            // Obtenemos la imagen correcta para esta pregunta
-            int correctAnswerImageResId = 0;
-            if (QuestionAnswer.isImageAnswer(i)) {
-                correctAnswerImageResId = QuestionAnswer.getCorrectChoiceImage(i);
-            }
-
-            // Solo pasamos la imagen de la respuesta correcta
-            questionItems.add(new QuestionItem("Pregunta " + (i + 1) + ": " + question + "\nRespuesta correcta: " + correctAnswer, questionImageResId, null, correctAnswerImageResId));
-        }
-
-        // Configurar el adaptador
-        QuestionAdapter adapter = new QuestionAdapter(this, questionItems);
+        // Para mostrar texto
+        QuestionScoreAdapter adapter = new QuestionScoreAdapter(this, questions);
         questionListView.setAdapter(adapter);
     }
 }
