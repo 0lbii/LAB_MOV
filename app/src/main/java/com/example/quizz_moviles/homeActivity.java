@@ -32,5 +32,14 @@ public class homeActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
+        Button buttonManageQuestion = findViewById(R.id.button_manageQuestion);
+
+        buttonManageQuestion.setOnClickListener(v -> {
+            // Redirigir a la actividad de gestión de preguntas
+            Intent intent = new Intent(homeActivity.this, QuestionListActivity.class);
+            startActivity(intent);
+        });
+
+
     }
 }

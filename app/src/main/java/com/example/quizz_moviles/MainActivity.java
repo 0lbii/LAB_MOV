@@ -39,7 +39,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        // Encontrar la ImageView por ID
+        // Encontrar la pagina de inicio por ID
         ImageView homeIcon = findViewById(R.id.homeIcon);
         homeIcon.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, homeActivity.class);

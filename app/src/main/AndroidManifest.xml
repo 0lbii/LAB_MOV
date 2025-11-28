@@ -6,9 +6,9 @@
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
-        android:icon="@mipmap/ic_launcher"
-        android:label="Quiz de Móviles"
-        android:roundIcon="@mipmap/ic_launcher_round"
+        android:icon="@mipmap/ic_launcher_icon"
+        android:label="Quizz de Móviles"
+        android:roundIcon="@mipmap/ic_launcher_icon_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Quizz"
         tools:targetApi="31">
@@ -32,9 +32,20 @@
         <activity
             android:name="com.example.quizz_moviles.scoreActivity"
             android:exported="false" />
+
+        <!-- Actividad principal -->
         <activity
             android:name="com.example.quizz_moviles.homeActivity"
             android:exported="false" />
+
+        <!-- Actividad para gestionar preguntas -->
+        <activity android:name="com.example.quizz_moviles.QuestionListActivity" />
+
+        <!-- Actividad para añadir preguntas -->
+        <activity android:name="com.example.quizz_moviles.AddQuestionActivity" />
+
+        <!-- Actividad para editar preguntas -->
+        <activity android:name="com.example.quizz_moviles.EditQuestionActivity" />
 
 
 

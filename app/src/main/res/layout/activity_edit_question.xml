@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/homeIcon"
+            android:layout_width="56dp"
+            android:layout_height="38dp"
+            android:contentDescription="@string/todo"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.115"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.1"
+            app:srcCompat="@drawable/casa" />
+
+        <TextView
+            android:text="@string/editar_pregunta"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Texto de la pregunta -->
+        <EditText
+            android:id="@+id/editQuestionText"
+            android:hint="@string/texto_de_la_pregunta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Switch: ¿La pregunta tiene imagen -->
+        <CheckBox
+            android:id="@+id/check_is_image_question"
+            android:text="@string/pregunta_con_imagen"
+            android:layout_marginTop="10dp"
+            android:buttonTint="#FF8C00"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/edit_question_image_res"
+            android:hint="@string/id_recurso_imagen_pregunta_opcional"
+            android:layout_marginTop="6dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Respuestas -->
+        <EditText
+            android:id="@+id/editChoice1"
+            android:hint="Opción 1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/editChoice2"
+            android:hint="Opción 2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/editChoice3"
+            android:hint="Opción 3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/editChoice4"
+            android:hint="Opción 4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Switch: respuestas con imágenes -->
+        <CheckBox
+            android:id="@+id/check_is_image_answer"
+            android:text="¿Respuestas con imágenes?"
+            android:layout_marginTop="10dp"
+            android:buttonTint="#FF8C00"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Imagen de cada respuesta -->
+        <EditText
+            android:id="@+id/edit_choice_image1"
+            android:hint="ID imagen opción 1 (opcional)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/edit_choice_image2"
+            android:hint="ID imagen opción 2 (opcional)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/edit_choice_image3"
+            android:hint="ID imagen opción 3 (opcional)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/edit_choice_image4"
+            android:hint="ID imagen opción 4 (opcional)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Respuesta correcta -->
+        <EditText
+            android:id="@+id/edit_correct_answer"
+            android:hint="Respuesta correcta"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Botones -->
+        <Button
+            android:id="@+id/btnSave"
+            android:text="Guardar cambios"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#FF8C00"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:text="Eliminar pregunta"
+            android:backgroundTint="#cc0000"
+            android:layout_marginTop="10dp"
+            android:textColor="#ffffff"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+</ScrollView>

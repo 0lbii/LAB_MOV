@@ -29,5 +29,12 @@
     <string name="correct_answer_image">Correct answer image</string>
     <string name="correct_answer">Respuesta correcta: %1$s</string>
     <string name="question_number">Pregunta %1$d: %2$s</string>
+    <string name="gestionar_preguntas">Gestionar Preguntas</string>
+    <string name="preguntas_registradas">Preguntas registradas</string>
+    <string name="a_adir_pregunta">Añadir pregunta</string>
+    <string name="editar_pregunta">Editar pregunta</string>
+    <string name="texto_de_la_pregunta">Texto de la pregunta</string>
+    <string name="pregunta_con_imagen">¿Pregunta con imagen?</string>
+    <string name="id_recurso_imagen_pregunta_opcional">ID recurso imagen pregunta (opcional)</string>
 
 </resources>

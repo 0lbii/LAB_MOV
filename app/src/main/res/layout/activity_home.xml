@@ -44,19 +44,29 @@
         app:lottie_rawRes="@raw/quizz" />
 
     <Button
+        android:id="@+id/button_manageQuestion"
+        android:layout_width="200dp"
+        android:layout_height="80dp"
+        android:text="@string/gestionar_preguntas"
+        android:textSize="24sp"
+        android:backgroundTint="#8A8686"
+        android:textColor="#000000"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/button_toquizz" />
+
+    <Button
         android:id="@+id/button_toquizz"
         android:layout_width="200dp"
         android:layout_height="80dp"
-        android:layout_centerInParent="true"
         android:text="@string/start_button"
-        tools:ignore="TextContrastCheck"
         android:textSize="24sp"
         android:backgroundTint="#FF8C00"
         android:textColor="#000000"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.85" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginBottom="32dp" />
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>

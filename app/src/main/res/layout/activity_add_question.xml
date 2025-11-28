@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/homeIcon"
+            android:layout_width="56dp"
+            android:layout_height="38dp"
+            android:contentDescription="@string/todo"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.115"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.1"
+            app:srcCompat="@drawable/casa" />
+
+        <TextView
+            android:text="Nueva pregunta"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Texto pregunta -->
+        <EditText
+            android:id="@+id/add_question_text"
+            android:hint="Texto de la pregunta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <CheckBox
+            android:id="@+id/add_is_image_question"
+            android:text="¿Pregunta con imagen?"
+            android:layout_marginTop="10dp"
+            android:buttonTint="#FF8C00"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/add_question_image_res"
+            android:hint="ID recurso imagen pregunta (por ej. 'pearphone')"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Opciones -->
+        <EditText
+            android:id="@+id/add_choice1"
+            android:hint="Opción 1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/add_choice2"
+            android:hint="Opción 2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/add_choice3"
+            android:hint="Opción 3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/add_choice4"
+            android:hint="Opción 4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <CheckBox
+            android:id="@+id/add_is_image_answer"
+            android:text="¿Respuestas con imágenes?"
+            android:layout_marginTop="10dp"
+            android:buttonTint="#FF8C00"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/add_choice_image1"
+            android:hint="ID imagen opción 1 (por ej. incorrecto)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/add_choice_image2"
+            android:hint="ID imagen opción 2 (por ej. conector)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/add_choice_image3"
+            android:hint="ID imagen opción 3 (por ej. movil1)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/add_choice_image4"
+            android:hint="ID imagen opción 4 (por ej.bateria)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/add_correct_answer"
+            android:hint="Respuesta correcta"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/button_save_new_question"
+            android:text="Guardar nueva pregunta"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#FF8C00"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+</ScrollView>
