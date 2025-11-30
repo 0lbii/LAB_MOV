@@ -54,6 +54,10 @@
             android:name="com.example.quizz_moviles.UserManualActivity"
             android:exported="false" />
 
+        <!-- Actividad de ajustes -->
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false" />
 
     </application>
 </manifest>
