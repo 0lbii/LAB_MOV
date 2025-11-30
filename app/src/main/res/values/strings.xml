@@ -36,5 +36,6 @@
     <string name="texto_de_la_pregunta">Texto de la pregunta</string>
     <string name="pregunta_con_imagen">¿Pregunta con imagen?</string>
     <string name="id_recurso_imagen_pregunta_opcional">ID recurso imagen pregunta (opcional)</string>
+    <string name="user_manual_button">Manual de Usuario</string>
 
 </resources>
