@@ -8,8 +8,6 @@ import android.content.Intent;
 import android.widget.Button;
 
 import com.airbnb.lottie.LottieAnimationView;
-import android.widget.ImageView;
-
 public class homeActivity extends AppCompatActivity {
 
     @Override
@@ -41,16 +39,6 @@ public class homeActivity extends AppCompatActivity {
             Intent intent = new Intent(homeActivity.this, QuestionListActivity.class);
             startActivity(intent);
         });
-
-        Button buttonUserManual = findViewById(R.id.button_user_manual);
-
-        buttonUserManual.setOnClickListener(v -> {
-            Intent intent = new Intent(homeActivity.this, UserManualActivity.class);
-
-            startActivity(intent);
-        });
-
-
 
 
     }
