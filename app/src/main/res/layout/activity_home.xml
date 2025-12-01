@@ -6,33 +6,72 @@
     android:layout_height="match_parent"
     tools:context=".homeActivity">
 
+
+
+
+
+    <!-- CORRECCIÓN: Se agregaron las constraints externas para fijar la toolbar arriba -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary"
+        android:elevation="80dp"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="30dp"
+                android:contentDescription="Logo de la app"
+                android:src="@drawable/icono"
+                tools:ignore="HardcodedText" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="QuizMovil"
+                android:textColor="@android:color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                tools:ignore="HardcodedText" />
+        </LinearLayout>
+
+    </androidx.appcompat.widget.Toolbar>
+
     <TextView
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:text="@string/title_home"
-        android:gravity="center"
         android:layout_gravity="center"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="60dp"
+        android:gravity="center"
+        android:text="@string/title_home"
         android:textColor="#000000"
         android:textSize="35sp"
         android:textStyle="bold"
-        android:layout_marginTop="60dp"
-        android:layout_marginHorizontal="16dp"
-        tools:ignore="TextContrastCheck"
-
         app:layout_constraintBottom_toBottomOf="@+id/lottieAnimationView"
-        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-
-        app:layout_constraintHorizontal_bias="0.495"
+        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.189"
-        app:layout_constraintVertical_chainStyle="packed" />
+        app:layout_constraintVertical_bias="0.261"
+        app:layout_constraintVertical_chainStyle="packed"
+        tools:ignore="TextContrastCheck,HardcodedColor" />
 
     <com.airbnb.lottie.LottieAnimationView
         android:id="@+id/lottieAnimationView"
         android:layout_width="300dp"
         android:layout_height="300dp"
-        tools:ignore="ImageContrastCheck"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.497"
@@ -41,58 +80,65 @@
         app:layout_constraintVertical_bias="0.499"
         app:lottie_autoPlay="true"
         app:lottie_loop="true"
-        app:lottie_rawRes="@raw/quizz" />
+        app:lottie_rawRes="@raw/quizz"
+        tools:ignore="ImageContrastCheck" />
+
+    <!-- Botón Manual de Usuario (El que va más arriba de los 3 botones) -->
+    <Button
+        android:id="@+id/button_user_manual"
+        android:layout_width="200dp"
+        android:layout_height="80dp"
+        android:backgroundTint="#8A8686"
+        android:text="@string/user_manual_button"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toTopOf="@+id/button_manageQuestion"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:ignore="HardcodedColor" />
 
     <Button
         android:id="@+id/button_manageQuestion"
         android:layout_width="200dp"
         android:layout_height="80dp"
-        android:text="@string/gestionar_preguntas"
-        android:textSize="24sp"
         android:backgroundTint="#8A8686"
+        android:text="@string/gestionar_preguntas"
         android:textColor="#000000"
-        app:layout_constraintStart_toStartOf="parent"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toTopOf="@id/button_toquizz"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintBottom_toTopOf="@id/button_toquizz" />
+        app:layout_constraintStart_toStartOf="parent"
+        tools:ignore="HardcodedColor" />
 
     <Button
         android:id="@+id/button_toquizz"
         android:layout_width="200dp"
         android:layout_height="80dp"
-        android:text="@string/start_button"
-        android:textSize="24sp"
+        android:layout_marginBottom="32dp"
         android:backgroundTint="#FF8C00"
+        android:text="@string/start_button"
         android:textColor="#000000"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent"
-        android:layout_marginBottom="32dp" />
-    <!-- Botón para el Manual de Usuario -->
-    <Button
-        android:id="@+id/button_user_manual"
-        android:layout_width="200dp"
-        android:layout_height="80dp"
-        android:text="@string/user_manual_button"
         android:textSize="24sp"
-        android:backgroundTint="#8A8686"
-        android:textColor="#000000"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintBottom_toTopOf="@+id/button_manageQuestion" />
+        app:layout_constraintStart_toStartOf="parent"
+        tools:ignore="HardcodedColor" />
 
-        <ImageView
-            android:id="@+id/settingsIcon"
-            android:layout_width="71dp"
-            android:layout_height="63dp"
-            android:layout_marginTop="48dp"
-            android:layout_marginEnd="332dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:clickable="true"
-            android:contentDescription="Ajustes"
-            android:focusable="true"
-            android:padding="8dp"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintTop_toTopOf="parent"
-            app:srcCompat="@drawable/baseline_settings_24" />
+    <!-- CORRECCIÓN: Optimización de posición. Se cambió el margen derecho gigante por anclaje izquierdo -->
+    <ImageView
+        android:id="@+id/settingsIcon"
+        android:layout_width="80dp"
+        android:layout_height="71dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="76dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:clickable="true"
+        android:contentDescription="Ajustes"
+        android:focusable="true"
+        android:padding="8dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/baseline_settings_24"
+        tools:ignore="HardcodedText" />
 
-    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
