@@ -50,12 +50,6 @@ public class homeActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
-        ImageView settingsIcon = findViewById(R.id.settingsIcon);
-        settingsIcon.setOnClickListener(v -> {
-            Intent intent = new Intent(homeActivity.this, SettingsActivity.class);
-            startActivity(intent);
-        });
-
 
 
 
