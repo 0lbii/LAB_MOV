@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -5,6 +6,7 @@
     android:layout_height="match_parent"
     tools:context=".UserManualActivity">
 
+    <!-- 1. TOOLBAR -->
     <include
         android:id="@+id/toolbar"
         layout="@layout/component_toolbar"
@@ -14,45 +16,51 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
+    <!-- 2. ICONO CASA (Alineado a la izquierda, debajo de la toolbar) -->
     <ImageView
         android:id="@+id/homeIcon"
-        android:layout_width="56dp"
-        android:layout_height="38dp"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
         android:contentDescription="@string/todo"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.045"
+        android:padding="4dp"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.115"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar"
         app:srcCompat="@drawable/casa" />
+
 
     <TextView
         android:id="@+id/text_manual_title"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="80dp"
-        android:text="Manual de Usuario"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.54"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
-    <TextView
         android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:gravity="center"
+        android:text="Manual de Usuario"
+        android:textColor="#000000"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/homeIcon"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/homeIcon"
+        app:layout_constraintTop_toTopOf="@+id/homeIcon"
+        tools:ignore="HardcodedText" />
+
+
+    <TextView
+        android:id="@+id/manualBody"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
         android:layout_margin="16dp"
-        android:text="¡Bienvenido a QuizMovil!\n\n• Pulsa 'Empezar' para ponerte a prueba.\n\n• Ve a 'Gestionar Preguntas' para crear o editar contenido.\n\n• Usa la Casa 🏠 para volver al inicio.\n\n• Usa los Ajustes ⚙️ para el volumen y compartir."
-        android:textAlignment="center"
-        android:textSize="18sp"
+        android:gravity="start"
+        android:lineSpacingExtra="6dp"
+        android:text="@string/textomanual"
+        android:textColor="#000000"
+        android:textSize="16sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/text_manual_title"
-        app:layout_constraintVertical_bias="0.066"
+        app:layout_constraintTop_toBottomOf="@+id/homeIcon"
         tools:ignore="TextContrastCheck" />
-
 
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -56,4 +56,6 @@
     <string name="id_imagen_opci_n_4_por_ej_bateria_add_choice">ID imagen opción 4 (por ej.bateria)</string>
     <string name="respuesta_correcta_add_choice">Respuesta correcta</string>
     <string name="guardar_nueva_pregunta_add_choice">Guardar nueva pregunta</string>
+    <string name="textomanual">¡Bienvenido a QuizMovil!\n\n- Encontrarás preguntas variadas donde deberás elegir la opción correcta mediante texto o imágenes.\n\n- En la parte superior tendrás siempre visible un contador con tus aciertos, fallos y puntuación actual en tiempo real.\n\n- Tus respuestas se corrigen al instante indicando si has acertado o fallado visualmente.\n\n- Al finalizar, verás un resumen con tus estadísticas totales.\n\n- Pulsa \'Empezar\' para jugar o \'Gestionar Preguntas\' para modificar el contenido.\n\n- Usa los Ajustes para controlar el volumen y el icono de la Casa para volver siempre al inicio.</string>
+    <string name="manualusuario"> Manual de Usuario</string>
 </resources>
