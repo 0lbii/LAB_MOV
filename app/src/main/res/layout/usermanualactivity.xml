@@ -45,7 +45,7 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_margin="16dp"
-        android:text="¡Bienvenido a Quizz de Móviles!\n\nPara jugar una partida, pulsa 'Jugar'.\n\nPara añadir, editar o borrar preguntas, pulsa 'Gestionar Preguntas'."
+        android:text="¡Bienvenido a QuizMovil!\n\n• Pulsa 'Empezar' para ponerte a prueba.\n\n• Ve a 'Gestionar Preguntas' para crear o editar contenido.\n\n• Usa la Casa 🏠 para volver al inicio.\n\n• Usa los Ajustes ⚙️ para el volumen y compartir."
         android:textAlignment="center"
         android:textSize="18sp"
         app:layout_constraintBottom_toBottomOf="parent"
