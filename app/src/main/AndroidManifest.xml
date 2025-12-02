@@ -46,7 +46,10 @@
 
         <!-- Actividad para editar preguntas -->
         <activity android:name="com.example.quizz_moviles.EditQuestionActivity" />
-
+        <!-- Actividad para el manual de usuario -->
+        <activity
+            android:name="com.example.quizz_moviles.UserManualActivity"
+            android:exported="false" />
 
 
     </application>

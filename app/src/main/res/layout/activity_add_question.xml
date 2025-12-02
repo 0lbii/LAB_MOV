@@ -23,15 +23,16 @@
             app:layout_constraintVertical_bias="0.1"
             app:srcCompat="@drawable/casa" />
 
+        <!-- Texto pregunta -->
+
         <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
             android:text="Nueva pregunta"
             android:textSize="22sp"
-            android:textStyle="bold"
-            android:layout_marginBottom="20dp"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
+            android:textStyle="bold" />
 
-        <!-- Texto pregunta -->
         <EditText
             android:id="@+id/add_question_text"
             android:hint="Texto de la pregunta"
