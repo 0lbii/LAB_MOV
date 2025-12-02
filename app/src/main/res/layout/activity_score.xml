@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".scoreActivity"> <!-- Asegúrate de que este context sea correcto -->
+    tools:context=".scoreActivity">
 
     <!-- 1. LA TOOLBAR (Siempre pegada arriba y a los lados) -->
     <include
@@ -16,7 +16,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <!-- 2. Botón Home (Ahora depende de la Toolbar, no del Parent) -->
+    <!-- 2. Botón Home -->
     <ImageView
         android:id="@+id/homeButton"
         android:layout_width="48dp"
@@ -64,8 +64,7 @@
         app:layout_constraintTop_toBottomOf="@+id/tittle_score"
         tools:ignore="TextContrastCheck" />
 
-    <!-- 5. Lista de respuestas (ListView)
-         Le he puesto 0dp de ancho y margenes para que no se salga de pantalla en moviles pequeños -->
+    <!-- 5. Lista de respuestas (ListView)-->
     <ListView
         android:id="@+id/questionListView"
         android:layout_width="0dp"

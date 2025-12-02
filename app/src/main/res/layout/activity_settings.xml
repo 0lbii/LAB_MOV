@@ -45,8 +45,7 @@
         app:layout_constraintVertical_bias="0.125"
         app:srcCompat="@drawable/casa" />
 
-    <!-- NUEVO: ICONO DE VOLUMEN -->
-    <!-- Se coloca a la izquierda y se centra verticalmente con la SeekBar -->
+    <!-- ICONO DE VOLUMEN -->
     <ImageView
         android:id="@+id/volumeIcon"
         android:layout_width="32dp"
@@ -58,7 +57,6 @@
         app:layout_constraintTop_toTopOf="@+id/volumeSeekBar"
         app:srcCompat="@drawable/ic_volumen"
         app:tint="#000000" />
-    <!-- El tint es para pintarlo de negro, cámbialo si quieres -->
 
     <!-- BARRA DE VOLUMEN MODIFICADA -->
     <SeekBar
@@ -75,7 +73,6 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@+id/volumeIcon"
         app:layout_constraintTop_toBottomOf="@+id/settings_title" />
-    <!-- start_toEndOf volumeIcon: Empieza justo después del icono -->
 
     <!-- INTERRUPTOR DE SILENCIO -->
     <Switch

@@ -39,7 +39,6 @@ public class MusicManager {
         }
     }
 
-    // --- NUEVOS MÉTODOS PARA SINCRONIZAR LA PANTALLA ---
     public static boolean isMuted() {
         return isMuted;
     }
