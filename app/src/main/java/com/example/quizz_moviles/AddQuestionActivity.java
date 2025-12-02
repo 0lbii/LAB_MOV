@@ -70,7 +70,6 @@ public class AddQuestionActivity extends AppCompatActivity {
                 q.choice3 = c3.getText().toString().trim();
                 q.choice4 = c4.getText().toString().trim();
 
-                // Booleanos
                 q.isImageQuestion = swImageQuestion.isChecked();
                 q.isImageAnswer = swImageAnswer.isChecked();
 
@@ -84,8 +83,7 @@ public class AddQuestionActivity extends AppCompatActivity {
                 q.choiceImage4 = parseDrawableOrZero(img4.getText().toString().trim());
 
                 // Guardar la respuesta correcta:
-                // - Si las respuestas son imágenes, el sistema actual espera que correctAnswer
-                //   contenga el nombre del recurso (ej. "pearphone"). Indícale al usuario eso en la UI.
+                // - Si las respuestas son imágenes, guarda el nombre del recurso.
                 // - Si las respuestas son texto, guardamos la cadena tal cual.
                 String correctText = correct.getText().toString().trim();
                 if (q.isImageAnswer) {
@@ -94,7 +92,7 @@ public class AddQuestionActivity extends AppCompatActivity {
                         // intentar traducir a res id primero
                         int maybeRes = parseDrawableOrZero(correctText);
                         if (maybeRes != 0) {
-                            // obtenemos el nombre del recurso y lo guardamos (esto es lo que compara MainActivity)
+                            // obtenemos el nombre del recurso y lo guardamos
                             q.correctAnswer = getResources().getResourceEntryName(maybeRes);
                         } else {
                             // asumimos que ha escrito directamente el nombre (ej. "pearphone")
@@ -113,7 +111,6 @@ public class AddQuestionActivity extends AppCompatActivity {
                     q.correctAnswer = correctText;
                 }
 
-                // Inserción en Room (DAO debe tener @Insert)
                 DatabaseClient.getInstance(getApplicationContext())
                         .getAppDatabase()
                         .questionDao()
@@ -132,12 +129,7 @@ public class AddQuestionActivity extends AppCompatActivity {
         }).start();
     }
 
-    /**
-     * Convertir un string a un id drawable:
-     * - Si el string es un entero parseable -> intenta usarlo como id.
-     * - Si no, busca por nombre de recurso drawable (getIdentifier).
-     * - Si está vacío o no se encuentra -> 0.
-     */
+    // Convertir string a id de recurso
     @SuppressLint("DiscouragedApi")
     private int parseDrawableOrZero(String s) {
         if (s == null || s.isEmpty()) return 0;
