@@ -21,6 +21,8 @@ public class homeActivity extends AppCompatActivity {
         // 1. Buscamos la toolbar en el diseño
         Toolbar toolbar = findViewById(R.id.toolbar);
 
+        // Inicia la música usando tu archivo "musica_fondo"
+        MusicManager.startMusic(this, R.raw.musica_fondo);
         // 2. Le decimos a la actividad que esa es la barra buena
         setSupportActionBar(toolbar);
 
