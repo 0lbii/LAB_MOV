@@ -1,5 +1,6 @@
 package com.example.quizz_moviles;
 
+import android.annotation.SuppressLint;
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button; // Importante
@@ -25,7 +26,7 @@ public class SettingsActivity extends AppCompatActivity {
 
         // --- 2. LOGICA DE AUDIO (VOLUMEN Y SILENCIO) ---
         SeekBar volumeSeekBar = findViewById(R.id.volumeSeekBar);
-        Switch muteSwitch = findViewById(R.id.muteSwitch);
+        @SuppressLint("UseSwitchCompatOrMaterialCode") Switch muteSwitch = findViewById(R.id.muteSwitch);
 
         if (volumeSeekBar != null && muteSwitch != null) {
 
