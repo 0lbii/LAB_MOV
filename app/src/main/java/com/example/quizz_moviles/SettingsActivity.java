@@ -2,6 +2,7 @@ package com.example.quizz_moviles;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.widget.Button; // Importante
 import android.widget.ImageView;
 import android.widget.SeekBar;
 import android.widget.Switch;
@@ -14,7 +15,7 @@ public class SettingsActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_settings);
 
-        // --- ICONO HOME ---
+        // --- 1. ICONO HOME ---
         ImageView homeIcon = findViewById(R.id.homeIcon);
         homeIcon.setOnClickListener(v -> {
             Intent intent = new Intent(SettingsActivity.this, homeActivity.class);
@@ -22,32 +23,23 @@ public class SettingsActivity extends AppCompatActivity {
             finish();
         });
 
+        // --- 2. LOGICA DE AUDIO (VOLUMEN Y SILENCIO) ---
         SeekBar volumeSeekBar = findViewById(R.id.volumeSeekBar);
         Switch muteSwitch = findViewById(R.id.muteSwitch);
 
         if (volumeSeekBar != null && muteSwitch != null) {
 
-            // -----------------------------------------------------------
-            // 1. SINCRONIZACIÓN INICIAL (Esto arregla tu problema)
-            // -----------------------------------------------------------
-
-            // Recuperamos cómo estaba el volumen real (ej: 0.8) y lo pasamos a la barra (80)
+            // Sincronización inicial
             int volumenGuardado = (int) (MusicManager.getVolume() * 100);
             volumeSeekBar.setProgress(volumenGuardado);
 
-            // Recuperamos si estaba silenciado
             boolean estaSilenciado = MusicManager.isMuted();
             muteSwitch.setChecked(estaSilenciado);
 
-            // Si estaba silenciado, bloqueamos la barra visualmente nada más entrar
             volumeSeekBar.setEnabled(!estaSilenciado);
             volumeSeekBar.setAlpha(estaSilenciado ? 0.5f : 1.0f);
 
-            // -----------------------------------------------------------
-            // 2. LISTENERS (Lo que pasa cuando tocas)
-            // -----------------------------------------------------------
-
-            // Listener de la barra
+            // Listeners
             volumeSeekBar.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
                 @Override
                 public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {
@@ -60,13 +52,26 @@ public class SettingsActivity extends AppCompatActivity {
                 public void onStopTrackingTouch(SeekBar seekBar) {}
             });
 
-            // Listener del Switch
             muteSwitch.setOnCheckedChangeListener((buttonView, isChecked) -> {
                 MusicManager.setMute(isChecked);
-
-                // Bloquear/Desbloquear barra
                 volumeSeekBar.setEnabled(!isChecked);
                 volumeSeekBar.setAlpha(isChecked ? 0.5f : 1.0f);
+            });
+        }
+
+
+
+        Button btnShare = findViewById(R.id.btnShare);
+
+        if (btnShare != null) {
+            btnShare.setOnClickListener(v -> {
+                Intent sendIntent = new Intent();
+                sendIntent.setAction(Intent.ACTION_SEND);
+                sendIntent.putExtra(Intent.EXTRA_TEXT, "¡Hola! He conseguido una puntuación genial en QuizMovil. ¿Te atreves a superarme?");
+                sendIntent.setType("text/plain");
+
+                Intent shareIntent = Intent.createChooser(sendIntent, "Compartir vía...");
+                startActivity(shareIntent);
             });
         }
     }
