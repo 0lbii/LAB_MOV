@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     xmlns:app="http://schemas.android.com/apk/res-auto">
@@ -29,19 +30,21 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginBottom="20dp"
-            android:text="Nueva pregunta"
+            android:text="@string/nueva_pregunta"
             android:textSize="22sp"
             android:textStyle="bold" />
 
         <EditText
             android:id="@+id/add_question_text"
-            android:hint="Texto de la pregunta"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_width="380dp"
+            android:layout_height="48dp"
+            android:hint="@string/texto_de_la_pregunta_add_choice"
+            android:inputType="textCapSentences|textMultiLine"
+            tools:ignore="Autofill,TextContrastCheck" />
 
         <CheckBox
             android:id="@+id/add_is_image_question"
-            android:text="¿Pregunta con imagen?"
+            android:text="@string/pregunta_con_imagen_add_choice"
             android:layout_marginTop="10dp"
             android:buttonTint="#FF8C00"
             android:layout_width="wrap_content"
@@ -49,38 +52,48 @@
 
         <EditText
             android:id="@+id/add_question_image_res"
-            android:hint="ID recurso imagen pregunta (por ej. 'pearphone')"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_width="380dp"
+            android:layout_height="48dp"
+            android:hint="@string/id_recurso_imagen_pregunta_por_ej_pearphone"
+            android:inputType="textCapSentences|textMultiLine"
+            tools:ignore="Autofill,TextContrastCheck" />
 
         <!-- Opciones -->
         <EditText
             android:id="@+id/add_choice1"
-            android:hint="Opción 1"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_width="380dp"
+            android:layout_height="48dp"
+            android:hint="@string/opci_n_1_add_choice"
+            android:inputType="textCapSentences|textMultiLine"
+            tools:ignore="Autofill,TextContrastCheck" />
 
         <EditText
             android:id="@+id/add_choice2"
-            android:hint="Opción 2"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_width="380dp"
+            android:layout_height="48dp"
+            android:hint="@string/opci_n_2_add_choice"
+            android:inputType="textCapSentences|textMultiLine"
+            tools:ignore="Autofill,TextContrastCheck" />
 
         <EditText
             android:id="@+id/add_choice3"
-            android:hint="Opción 3"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_width="380dp"
+            android:layout_height="48dp"
+            android:hint="@string/opci_n_3_add_choice"
+            android:inputType="textCapSentences|textMultiLine"
+            tools:ignore="Autofill,TextContrastCheck" />
 
         <EditText
             android:id="@+id/add_choice4"
-            android:hint="Opción 4"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_width="380dp"
+            android:layout_height="48dp"
+            android:hint="@string/opci_n_4_add_choice"
+            android:inputType="textCapSentences|textMultiLine"
+            tools:ignore="Autofill,TextContrastCheck" />
 
         <CheckBox
             android:id="@+id/add_is_image_answer"
-            android:text="¿Respuestas con imágenes?"
+            android:text="@string/respuestas_con_im_genes_add_choice"
             android:layout_marginTop="10dp"
             android:buttonTint="#FF8C00"
             android:layout_width="wrap_content"
@@ -88,41 +101,51 @@
 
         <EditText
             android:id="@+id/add_choice_image1"
-            android:hint="ID imagen opción 1 (por ej. incorrecto)"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_width="380dp"
+            android:layout_height="48dp"
+            android:hint="@string/id_imagen_opci_n_1_por_ej_incorrecto_add_choice"
+            android:inputType="textCapSentences|textMultiLine"
+            tools:ignore="Autofill,TextContrastCheck" />
 
         <EditText
             android:id="@+id/add_choice_image2"
-            android:hint="ID imagen opción 2 (por ej. conector)"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_width="380dp"
+            android:layout_height="48dp"
+            android:hint="@string/id_imagen_opci_n_2_por_ej_conector_add_choice"
+            android:inputType="textCapSentences|textMultiLine"
+            tools:ignore="Autofill,TextContrastCheck" />
 
         <EditText
             android:id="@+id/add_choice_image3"
-            android:hint="ID imagen opción 3 (por ej. movil1)"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_width="380dp"
+            android:layout_height="48dp"
+            android:hint="@string/id_imagen_opci_n_3_por_ej_movil1_addchoice"
+            android:inputType="textCapSentences|textMultiLine"
+            tools:ignore="Autofill,TextContrastCheck" />
 
         <EditText
             android:id="@+id/add_choice_image4"
-            android:hint="ID imagen opción 4 (por ej.bateria)"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_width="380dp"
+            android:layout_height="48dp"
+            android:hint="@string/id_imagen_opci_n_4_por_ej_bateria_add_choice"
+            android:inputType="textCapSentences|textMultiLine"
+            tools:ignore="Autofill,TextContrastCheck" />
 
         <EditText
             android:id="@+id/add_correct_answer"
-            android:hint="Respuesta correcta"
+            android:layout_width="380dp"
+            android:layout_height="48dp"
             android:layout_marginTop="10dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:hint="@string/respuesta_correcta_add_choice"
+            android:inputType="textCapSentences|textMultiLine"
+            tools:ignore="Autofill,TextContrastCheck" />
 
         <Button
             android:id="@+id/button_save_new_question"
-            android:text="Guardar nueva pregunta"
+            android:text="@string/guardar_nueva_pregunta_add_choice"
             android:layout_marginTop="20dp"
             android:backgroundTint="#FF8C00"
-            android:layout_width="match_parent"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"/>
 
     </LinearLayout>

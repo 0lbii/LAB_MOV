@@ -64,6 +64,7 @@
         android:layout_margin="16dp"
         android:contentDescription="@string/a_adir_pregunta"
         android:src="@drawable/add"
-        app:tint="@null" />
+        app:tint="@null"
+        tools:ignore="ImageContrastCheck,ClassNameCheck" />
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -37,4 +37,23 @@
     <string name="pregunta_con_imagen">¿Pregunta con imagen?</string>
     <string name="id_recurso_imagen_pregunta_opcional">ID recurso imagen pregunta (opcional)</string>
     <string name="user_manual_button">Manual de Usuario</string>
+    <string name="nueva_pregunta">Nueva pregunta</string>
+    <string name="opci_n_1_add_choice">Opción 1</string>
+    <string name="opci_n_2_add_choice">Opción 2</string>
+    <string name="ajustes">Ajustes</string>
+    <string name="compartir_app_con_amigos">Compartir App con amigos</string>
+    <string name="ajustes_de_la_aplicaci_n">Ajustes de la Aplicación</string>
+    <string name="icono_de_volumen">Icono de volumen</string>
+    <string name="opci_n_4_add_choice">Opción 4</string>
+    <string name="texto_de_la_pregunta_add_choice">Texto de la pregunta</string>
+    <string name="pregunta_con_imagen_add_choice">¿Pregunta con imagen?</string>
+    <string name="id_recurso_imagen_pregunta_por_ej_pearphone">ID recurso imagen pregunta (por ej. \'pearphone\')</string>
+    <string name="opci_n_3_add_choice">Opción 3</string>
+    <string name="respuestas_con_im_genes_add_choice">¿Respuestas con imágenes?</string>
+    <string name="id_imagen_opci_n_1_por_ej_incorrecto_add_choice">ID imagen opción 1 (por ej. incorrecto)</string>
+    <string name="id_imagen_opci_n_2_por_ej_conector_add_choice">ID imagen opción 2 (por ej. conector)</string>
+    <string name="id_imagen_opci_n_3_por_ej_movil1_addchoice">ID imagen opción 3 (por ej. movil1)</string>
+    <string name="id_imagen_opci_n_4_por_ej_bateria_add_choice">ID imagen opción 4 (por ej.bateria)</string>
+    <string name="respuesta_correcta_add_choice">Respuesta correcta</string>
+    <string name="guardar_nueva_pregunta_add_choice">Guardar nueva pregunta</string>
 </resources>

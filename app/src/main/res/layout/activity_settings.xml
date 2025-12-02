@@ -21,7 +21,7 @@
         android:id="@+id/settings_title"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Ajustes de la Aplicación"
+        android:text="@string/ajustes_de_la_aplicaci_n"
         android:textSize="24sp"
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -52,7 +52,7 @@
         android:layout_width="32dp"
         android:layout_height="32dp"
         android:layout_marginStart="32dp"
-        android:contentDescription="Icono de volumen"
+        android:contentDescription="@string/icono_de_volumen"
         app:layout_constraintBottom_toBottomOf="@+id/volumeSeekBar"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="@+id/volumeSeekBar"
@@ -104,15 +104,16 @@
         android:layout_marginHorizontal="32dp"
         android:layout_marginTop="256dp"
         android:backgroundTint="#FF8C00"
-        android:drawableLeft="@android:drawable/ic_menu_share"
+        android:drawableStart="@android:drawable/ic_menu_share"
         android:drawablePadding="8dp"
         android:padding="12dp"
-        android:text="Compartir App con amigos"
+        android:text="@string/compartir_app_con_amigos"
         android:textColor="#000000"
         android:textSize="16sp"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/muteSwitch" />
+        app:layout_constraintTop_toBottomOf="@+id/muteSwitch"
+        tools:ignore="VisualLintButtonSize" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
