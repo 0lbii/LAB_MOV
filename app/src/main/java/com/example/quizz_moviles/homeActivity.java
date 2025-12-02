@@ -9,6 +9,7 @@ import android.widget.Button;
 
 import com.airbnb.lottie.LottieAnimationView;
 import android.widget.ImageView;
+import androidx.appcompat.widget.Toolbar;
 
 public class homeActivity extends AppCompatActivity {
 
@@ -17,6 +18,16 @@ public class homeActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_home);
 
+        // 1. Buscamos la toolbar en el diseño
+        Toolbar toolbar = findViewById(R.id.toolbar);
+
+        // 2. Le decimos a la actividad que esa es la barra buena
+        setSupportActionBar(toolbar);
+
+        // Opcional: Si quieres quitar el título por defecto de Android para que se vea solo el tuyo (QuizMovil)
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().setDisplayShowTitleEnabled(false);
+        }
 
         // Obtener la LottieAnimationView
         LottieAnimationView lottieAnimationView = findViewById(R.id.lottieAnimationView);

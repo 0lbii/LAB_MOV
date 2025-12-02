@@ -1,144 +1,184 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    xmlns:app="http://schemas.android.com/apk/res-auto">
+    android:orientation="vertical"
+    tools:context=".EditQuestionActivity"> <!-- Pon aquí el nombre de tu Activity real -->
 
-    <LinearLayout
-        android:orientation="vertical"
-        android:padding="16dp"
+    <!-- 1. LA TOOLBAR (Fija arriba) -->
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/component_toolbar"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content" />
 
-        <ImageView
-            android:id="@+id/homeIcon"
-            android:layout_width="56dp"
-            android:layout_height="38dp"
-            android:contentDescription="@string/todo"
-            app:layout_constraintBottom_toBottomOf="parent"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintHorizontal_bias="0.115"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="parent"
-            app:layout_constraintVertical_bias="0.1"
-            app:srcCompat="@drawable/casa" />
+    <!-- 2. EL SCROLLVIEW (Ocupa el resto del espacio) -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
 
-        <TextView
-            android:text="@string/editar_pregunta"
-            android:textSize="22sp"
-            android:textStyle="bold"
-            android:layout_marginBottom="20dp"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
-
-        <!-- Texto de la pregunta -->
-        <EditText
-            android:id="@+id/editQuestionText"
-            android:hint="@string/texto_de_la_pregunta"
+        <!-- Contenido del formulario -->
+        <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
 
-        <!-- Switch: ¿La pregunta tiene imagen -->
-        <CheckBox
-            android:id="@+id/check_is_image_question"
-            android:text="@string/pregunta_con_imagen"
-            android:layout_marginTop="10dp"
-            android:buttonTint="#FF8C00"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content" />
+            <!-- Icono Home -->
+            <!-- He quitado las constraints porque en LinearLayout no sirven -->
+            <ImageView
+                android:id="@+id/homeIcon"
+                android:layout_width="56dp"
+                android:layout_height="38dp"
+                android:layout_marginBottom="16dp"
+                android:contentDescription="@string/todo"
+                app:srcCompat="@drawable/casa" />
 
-        <EditText
-            android:id="@+id/edit_question_image_res"
-            android:hint="@string/id_recurso_imagen_pregunta_opcional"
-            android:layout_marginTop="6dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:text="@string/editar_pregunta"
+                android:textSize="22sp"
+                android:textStyle="bold" />
 
-        <!-- Respuestas -->
-        <EditText
-            android:id="@+id/editChoice1"
-            android:hint="Opción 1"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content" />
+            <!-- Texto de la pregunta -->
+            <EditText
+                android:id="@+id/editQuestionText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/texto_de_la_pregunta"
+                android:inputType="textCapSentences|textMultiLine"
+                tools:ignore="Autofill" />
 
-        <EditText
-            android:id="@+id/editChoice2"
-            android:hint="Opción 2"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content" />
+            <!-- Switch: ¿La pregunta tiene imagen? -->
+            <CheckBox
+                android:id="@+id/check_is_image_question"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:buttonTint="#FF8C00"
+                android:text="@string/pregunta_con_imagen"
+                tools:ignore="HardcodedColor" />
 
-        <EditText
-            android:id="@+id/editChoice3"
-            android:hint="Opción 3"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content" />
+            <EditText
+                android:id="@+id/edit_question_image_res"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:hint="@string/id_recurso_imagen_pregunta_opcional"
+                android:inputType="text"
+                tools:ignore="Autofill" />
 
-        <EditText
-            android:id="@+id/editChoice4"
-            android:hint="Opción 4"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content" />
+            <!-- Respuestas -->
+            <EditText
+                android:id="@+id/editChoice1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Opción 1"
+                android:inputType="text"
+                tools:ignore="Autofill,HardcodedText" />
 
-        <!-- Switch: respuestas con imágenes -->
-        <CheckBox
-            android:id="@+id/check_is_image_answer"
-            android:text="¿Respuestas con imágenes?"
-            android:layout_marginTop="10dp"
-            android:buttonTint="#FF8C00"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content" />
+            <EditText
+                android:id="@+id/editChoice2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Opción 2"
+                android:inputType="text"
+                tools:ignore="Autofill,HardcodedText" />
 
-        <!-- Imagen de cada respuesta -->
-        <EditText
-            android:id="@+id/edit_choice_image1"
-            android:hint="ID imagen opción 1 (opcional)"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            <EditText
+                android:id="@+id/editChoice3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Opción 3"
+                android:inputType="text"
+                tools:ignore="Autofill,HardcodedText" />
 
-        <EditText
-            android:id="@+id/edit_choice_image2"
-            android:hint="ID imagen opción 2 (opcional)"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            <EditText
+                android:id="@+id/editChoice4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Opción 4"
+                android:inputType="text"
+                tools:ignore="Autofill,HardcodedText" />
 
-        <EditText
-            android:id="@+id/edit_choice_image3"
-            android:hint="ID imagen opción 3 (opcional)"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            <!-- Switch: respuestas con imágenes -->
+            <CheckBox
+                android:id="@+id/check_is_image_answer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:buttonTint="#FF8C00"
+                android:text="¿Respuestas con imágenes?"
+                tools:ignore="HardcodedColor,HardcodedText" />
 
-        <EditText
-            android:id="@+id/edit_choice_image4"
-            android:hint="ID imagen opción 4 (opcional)"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            <!-- Imagen de cada respuesta -->
+            <EditText
+                android:id="@+id/edit_choice_image1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="ID imagen opción 1 (opcional)"
+                android:inputType="text"
+                tools:ignore="Autofill,HardcodedText" />
 
-        <!-- Respuesta correcta -->
-        <EditText
-            android:id="@+id/edit_correct_answer"
-            android:hint="Respuesta correcta"
-            android:layout_marginTop="10dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            <EditText
+                android:id="@+id/edit_choice_image2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="ID imagen opción 2 (opcional)"
+                android:inputType="text"
+                tools:ignore="Autofill,HardcodedText" />
 
-        <!-- Botones -->
-        <Button
-            android:id="@+id/btnSave"
-            android:text="Guardar cambios"
-            android:layout_marginTop="20dp"
-            android:backgroundTint="#FF8C00"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            <EditText
+                android:id="@+id/edit_choice_image3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="ID imagen opción 3 (opcional)"
+                android:inputType="text"
+                tools:ignore="Autofill,HardcodedText" />
 
-        <Button
-            android:id="@+id/btnDelete"
-            android:text="Eliminar pregunta"
-            android:backgroundTint="#cc0000"
-            android:layout_marginTop="10dp"
-            android:textColor="#ffffff"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            <EditText
+                android:id="@+id/edit_choice_image4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="ID imagen opción 4 (opcional)"
+                android:inputType="text"
+                tools:ignore="Autofill,HardcodedText" />
 
-    </LinearLayout>
+            <!-- Respuesta correcta -->
+            <EditText
+                android:id="@+id/edit_correct_answer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:hint="Respuesta correcta"
+                android:inputType="text"
+                tools:ignore="Autofill,HardcodedText" />
 
-</ScrollView>
+            <!-- Botones -->
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="#FF8C00"
+                android:text="Guardar cambios"
+                tools:ignore="HardcodedColor,HardcodedText" />
+
+            <Button
+                android:id="@+id/btnDelete"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#cc0000"
+                android:text="Eliminar pregunta"
+                android:textColor="#ffffff"
+                tools:ignore="HardcodedColor,HardcodedText" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

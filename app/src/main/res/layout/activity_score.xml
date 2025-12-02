@@ -4,91 +4,94 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:padding="16dp">
+    tools:context=".scoreActivity"> <!-- Asegúrate de que este context sea correcto -->
 
-    <!-- Botón Home -->
+    <!-- 1. LA TOOLBAR (Siempre pegada arriba y a los lados) -->
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/component_toolbar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
-    <!-- Título -->
-
-    <!-- Puntuación -->
-
-    <!-- Lista de respuestas -->
-
+    <!-- 2. Botón Home (Ahora depende de la Toolbar, no del Parent) -->
     <ImageView
         android:id="@+id/homeButton"
         android:layout_width="48dp"
         android:layout_height="48dp"
-        android:layout_marginTop="24dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
         android:contentDescription="@string/ir_pantalla_inicio"
         android:padding="8dp"
         android:src="@drawable/casa"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar"
         tools:ignore="ImageContrastCheck" />
 
+    <!-- 3. Título (Alineado con el botón Home o centrado respecto al espacio restante) -->
     <TextView
         android:id="@+id/tittle_score"
-        android:layout_width="280dp"
-        android:layout_height="44dp"
-        android:layout_marginBottom="8dp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
         android:gravity="center"
         android:text="@string/resultados"
         android:textColor="#020202"
         android:textSize="30sp"
         android:textStyle="bold"
-        app:layout_constraintBottom_toTopOf="@id/scoreTextView"
+        app:layout_constraintBottom_toBottomOf="@+id/homeButton"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.215"
-        app:layout_constraintStart_toEndOf="@id/homeButton"
-        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/homeButton"
+        app:layout_constraintTop_toTopOf="@+id/homeButton"
         tools:ignore="TextContrastCheck" />
 
+    <!-- 4. Puntuación -->
     <TextView
         android:id="@+id/scoreTextView"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="8dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="16dp"
         android:gravity="center"
         android:text="@string/puntuacion"
         android:textColor="#020202"
         android:textSize="22sp"
         android:textStyle="bold"
-        app:layout_constraintBottom_toTopOf="@id/questionListView"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/tittle_score"
+        app:layout_constraintTop_toBottomOf="@+id/tittle_score"
         tools:ignore="TextContrastCheck" />
 
-    <!-- Animación Lottie -->
+    <!-- 5. Lista de respuestas (ListView)
+         Le he puesto 0dp de ancho y margenes para que no se salga de pantalla en moviles pequeños -->
     <ListView
         android:id="@+id/questionListView"
-        android:layout_width="360dp"
-        android:layout_height="397dp"
-        android:layout_marginBottom="8dp"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginVertical="16dp"
         android:clipToPadding="false"
         android:divider="@android:color/darker_gray"
         android:dividerHeight="1dp"
-        android:paddingTop="4dp"
-        android:paddingBottom="4dp"
-        app:layout_constraintBottom_toTopOf="@id/lottieAnimationView"
+        app:layout_constraintBottom_toTopOf="@+id/lottieAnimationView"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.473"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/scoreTextView" />
+        app:layout_constraintTop_toBottomOf="@+id/scoreTextView" />
 
+    <!-- 6. Animación Lottie -->
     <com.airbnb.lottie.LottieAnimationView
         android:id="@+id/lottieAnimationView"
         android:layout_width="200dp"
         android:layout_height="162dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
         app:lottie_autoPlay="true"
         app:lottie_loop="true"
         app:lottie_rawRes="@raw/trophy"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        tools:ignore="ImageContrastCheck"/>
-
-
+        tools:ignore="ImageContrastCheck" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
