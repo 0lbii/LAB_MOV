@@ -25,9 +25,7 @@ public class QuestionListActivity extends AppCompatActivity {
         recyclerView.setLayoutManager(new LinearLayoutManager(this));
 
         FloatingActionButton fab = findViewById(R.id.fabAdd);
-        fab.setOnClickListener(v -> {
-            startActivity(new Intent(this, AddQuestionActivity.class));
-        });
+        fab.setOnClickListener(v -> startActivity(new Intent(this, AddQuestionActivity.class)));
 
         // Encontrar la pagina de inicio por ID
         ImageView homeIcon = findViewById(R.id.homeIcon);

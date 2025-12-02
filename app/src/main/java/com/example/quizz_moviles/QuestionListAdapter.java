@@ -12,8 +12,8 @@ import java.util.List;
 
 public class QuestionListAdapter extends RecyclerView.Adapter<QuestionListAdapter.ViewHolder> {
 
-    List<Question> questions;
-    Context context;
+    final List<Question> questions;
+    final Context context;
 
     public QuestionListAdapter(List<Question> questions, Context context) {
         this.questions = questions;
@@ -45,7 +45,7 @@ public class QuestionListAdapter extends RecyclerView.Adapter<QuestionListAdapte
     }
 
     public static class ViewHolder extends RecyclerView.ViewHolder {
-        TextView text;
+        final TextView text;
 
         public ViewHolder(@NonNull View itemView) {
             super(itemView);

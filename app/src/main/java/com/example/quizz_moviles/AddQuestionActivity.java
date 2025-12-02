@@ -1,5 +1,6 @@
 package com.example.quizz_moviles;
 
+import android.annotation.SuppressLint;
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
@@ -94,8 +95,7 @@ public class AddQuestionActivity extends AppCompatActivity {
                         int maybeRes = parseDrawableOrZero(correctText);
                         if (maybeRes != 0) {
                             // obtenemos el nombre del recurso y lo guardamos (esto es lo que compara MainActivity)
-                            String resName = getResources().getResourceEntryName(maybeRes);
-                            q.correctAnswer = resName;
+                            q.correctAnswer = getResources().getResourceEntryName(maybeRes);
                         } else {
                             // asumimos que ha escrito directamente el nombre (ej. "pearphone")
                             q.correctAnswer = correctText;
@@ -138,6 +138,7 @@ public class AddQuestionActivity extends AppCompatActivity {
      * - Si no, busca por nombre de recurso drawable (getIdentifier).
      * - Si está vacío o no se encuentra -> 0.
      */
+    @SuppressLint("DiscouragedApi")
     private int parseDrawableOrZero(String s) {
         if (s == null || s.isEmpty()) return 0;
         // intentar parse int
@@ -145,7 +146,6 @@ public class AddQuestionActivity extends AppCompatActivity {
             return Integer.parseInt(s);
         } catch (NumberFormatException ignored) { }
         // buscar por nombre de recurso (sin extensión)
-        int resId = getResources().getIdentifier(s, "drawable", getPackageName());
-        return resId; // puede ser 0 si no existe
+        return getResources().getIdentifier(s, "drawable", getPackageName()); // puede ser 0 si no existe
     }
 }
