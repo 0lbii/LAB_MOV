@@ -6,7 +6,7 @@
     android:layout_height="match_parent"
     tools:context=".UserManualActivity">
 
-    <!-- 1. TOOLBAR -->
+
     <include
         android:id="@+id/toolbar"
         layout="@layout/component_toolbar"
@@ -16,7 +16,6 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <!-- 2. ICONO CASA (Alineado a la izquierda, debajo de la toolbar) -->
     <ImageView
         android:id="@+id/homeIcon"
         android:layout_width="48dp"

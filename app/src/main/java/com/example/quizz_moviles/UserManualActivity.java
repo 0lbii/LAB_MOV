@@ -16,7 +16,7 @@ public class UserManualActivity extends AppCompatActivity {
 
         ImageView homeIcon = findViewById(R.id.homeIcon);
 
-        // Configura el listener para que reaccione al clic
+
         homeIcon.setOnClickListener(v -> {
 
             Intent intent = new Intent(UserManualActivity.this, homeActivity.class);

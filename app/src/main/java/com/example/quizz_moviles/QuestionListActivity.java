@@ -27,7 +27,7 @@ public class QuestionListActivity extends AppCompatActivity {
         FloatingActionButton fab = findViewById(R.id.fabAdd);
         fab.setOnClickListener(v -> startActivity(new Intent(this, AddQuestionActivity.class)));
 
-        // Encontrar la pagina de inicio por ID
+
         ImageView homeIcon = findViewById(R.id.homeIcon);
         homeIcon.setOnClickListener(v -> {
             Intent intent = new Intent(QuestionListActivity.this, homeActivity.class);

@@ -4,29 +4,26 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".QuestionListActivity"> <!-- Cambia esto por el nombre real de tu Activity -->
+    tools:context=".QuestionListActivity">
 
-    <!-- CONTENEDOR VERTICAL: Para apilar Toolbar arriba y contenido abajo -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical">
 
-        <!-- 1. TU TOOLBAR (Incluida aquí arriba) -->
+
         <include
             android:id="@+id/toolbar"
             layout="@layout/component_toolbar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content" />
 
-        <!-- 2. EL CONTENIDO DE LA PANTALLA (Con padding para que no se pegue a los bordes) -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:orientation="vertical"
             android:padding="16dp">
 
-            <!-- Icono Home: He quitado las "constraints" porque en un LinearLayout no sirven -->
             <ImageView
                 android:id="@+id/homeIcon"
                 android:layout_width="56dp"
@@ -53,8 +50,6 @@
 
     </LinearLayout>
 
-    <!-- 3. EL BOTÓN FLOTANTE (FAB) -->
-    <!-- Se queda fuera de los LinearLayouts para flotar encima de todo -->
     <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/fabAdd"
         android:layout_width="wrap_content"

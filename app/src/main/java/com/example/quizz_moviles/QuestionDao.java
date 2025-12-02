@@ -23,10 +23,6 @@ public interface QuestionDao {
     @Delete
     void delete(Question question);
 
-// --Commented out by Inspection START (02/12/2025 14:05):
-//    @Query("DELETE FROM questions")
-//    void clear();
-// --Commented out by Inspection STOP (02/12/2025 14:05)
 
     @Query("SELECT * FROM questions")
     List<Question> getAll();

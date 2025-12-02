@@ -6,7 +6,7 @@
     android:layout_height="match_parent"
     tools:context=".SettingsActivity">
 
-    <!-- TOOLBAR -->
+
     <include
         android:id="@+id/toolbar"
         layout="@layout/component_toolbar"
@@ -16,7 +16,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <!-- TÍTULO -->
+
     <TextView
         android:id="@+id/settings_title"
         android:layout_width="wrap_content"
@@ -31,7 +31,7 @@
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.133" />
 
-    <!-- ICONO HOME -->
+
     <ImageView
         android:id="@+id/homeIcon"
         android:layout_width="56dp"
@@ -45,7 +45,7 @@
         app:layout_constraintVertical_bias="0.125"
         app:srcCompat="@drawable/casa" />
 
-    <!-- ICONO DE VOLUMEN -->
+
     <ImageView
         android:id="@+id/volumeIcon"
         android:layout_width="32dp"
@@ -58,7 +58,7 @@
         app:srcCompat="@drawable/ic_volumen"
         app:tint="#000000" />
 
-    <!-- BARRA DE VOLUMEN MODIFICADA -->
+
     <SeekBar
         android:id="@+id/volumeSeekBar"
         android:layout_width="0dp"
@@ -74,7 +74,7 @@
         app:layout_constraintStart_toEndOf="@+id/volumeIcon"
         app:layout_constraintTop_toBottomOf="@+id/settings_title" />
 
-    <!-- INTERRUPTOR DE SILENCIO -->
+
     <Switch
         android:id="@+id/muteSwitch"
         android:layout_width="wrap_content"
@@ -93,7 +93,7 @@
         app:layout_constraintTop_toBottomOf="@+id/volumeSeekBar"
         tools:ignore="UseSwitchCompatOrMaterialXml,HardcodedText,HardcodedColor" />
 
-    <!-- BOTÓN COMPARTIR -->
+
     <Button
         android:id="@+id/btnShare"
         android:layout_width="0dp"

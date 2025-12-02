@@ -23,7 +23,7 @@ public class AddQuestionActivity extends AppCompatActivity {
 
         qText = findViewById(R.id.add_question_text);
 
-        // CheckBoxes en el layout son CheckBox (no Switch)
+
         swImageQuestion = findViewById(R.id.add_is_image_question);
         swImageAnswer = findViewById(R.id.add_is_image_answer);
 
@@ -133,11 +133,11 @@ public class AddQuestionActivity extends AppCompatActivity {
     @SuppressLint("DiscouragedApi")
     private int parseDrawableOrZero(String s) {
         if (s == null || s.isEmpty()) return 0;
-        // intentar parse int
+
         try {
             return Integer.parseInt(s);
         } catch (NumberFormatException ignored) { }
-        // buscar por nombre de recurso (sin extensión)
+
         return getResources().getIdentifier(s, "drawable", getPackageName()); // puede ser 0 si no existe
     }
 }

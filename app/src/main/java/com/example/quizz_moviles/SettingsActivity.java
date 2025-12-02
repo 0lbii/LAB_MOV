@@ -16,7 +16,7 @@ public class SettingsActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_settings);
 
-        // --- 1. ICONO HOME ---
+
         ImageView homeIcon = findViewById(R.id.homeIcon);
         homeIcon.setOnClickListener(v -> {
             Intent intent = new Intent(SettingsActivity.this, homeActivity.class);
@@ -24,7 +24,7 @@ public class SettingsActivity extends AppCompatActivity {
             finish();
         });
 
-        // --- 2. LOGICA DE AUDIO (VOLUMEN Y SILENCIO) ---
+
         SeekBar volumeSeekBar = findViewById(R.id.volumeSeekBar);
         @SuppressLint("UseSwitchCompatOrMaterialCode") Switch muteSwitch = findViewById(R.id.muteSwitch);
 
@@ -40,7 +40,7 @@ public class SettingsActivity extends AppCompatActivity {
             volumeSeekBar.setEnabled(!estaSilenciado);
             volumeSeekBar.setAlpha(estaSilenciado ? 0.5f : 1.0f);
 
-            // Listeners
+
             volumeSeekBar.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
                 @Override
                 public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {

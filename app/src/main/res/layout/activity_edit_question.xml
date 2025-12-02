@@ -5,16 +5,16 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    tools:context=".EditQuestionActivity"> <!-- Pon aquí el nombre de tu Activity real -->
+    tools:context=".EditQuestionActivity">
 
-    <!-- 1. LA TOOLBAR (Fija arriba) -->
+
     <include
         android:id="@+id/toolbar"
         layout="@layout/component_toolbar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content" />
 
-    <!-- 2. EL SCROLLVIEW (Ocupa el resto del espacio) -->
+
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -28,7 +28,6 @@
             android:padding="16dp">
 
             <!-- Icono Home -->
-            <!-- He quitado las constraints porque en LinearLayout no sirven -->
             <ImageView
                 android:id="@+id/homeIcon"
                 android:layout_width="56dp"
@@ -54,7 +53,7 @@
                 android:inputType="textCapSentences|textMultiLine"
                 tools:ignore="Autofill,TextContrastCheck,TouchTargetSizeCheck" />
 
-            <!-- Switch: ¿La pregunta tiene imagen? -->
+
             <CheckBox
                 android:id="@+id/check_is_image_question"
                 android:layout_width="wrap_content"
