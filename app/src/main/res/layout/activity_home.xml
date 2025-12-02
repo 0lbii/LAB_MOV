@@ -80,7 +80,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintBottom_toTopOf="@+id/button_manageQuestion" />
-    <!--
+
         <ImageView
             android:id="@+id/settingsIcon"
             android:layout_width="71dp"
@@ -94,7 +94,7 @@
             android:padding="8dp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent"
-            app:srcCompat="@drawable/baseline_settings_24" /> -->
+            app:srcCompat="@drawable/baseline_settings_24" />
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>
